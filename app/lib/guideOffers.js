@@ -3,12 +3,7 @@
 // itself until the end of `ends` (Eastern time) and then disappears on its own,
 // so nothing has to be removed afterwards; delete the entry when you tidy up.
 export const GUIDE_OFFERS = {
-  "beachcomber-miami-8-southern-caribbean--aru-bon-pp|2027-02-19": {
-    ends: "2026-11-29",
-    text: "My rate for this sailing is $2,381.70 for two on a balcony, gratuities included, with a $75 onboard credit.",
-    href: "/deals/miami-southern-caribbean-feb-2027/",
-    cta: "See the side-by-side",
-  },
+  // "<itinerary id>|<YYYY-MM-DD>": { ends: "YYYY-MM-DD", text: "...", href: "/deals/.../", cta: "..." },
 };
 
 const label = (iso) => {
