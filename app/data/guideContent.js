@@ -433,8 +433,8 @@ export const SHIPS = {
       // Before launch she is described as coming; after January 9, 2027 the plain description returns.
       [
         "The newest and largest in the fleet",
-        "She launches from PortMiami in January 2027, with 10 stateroom types from cozy interiors to corner suites.",
-        "Beachcomber has 10 stateroom types, from cozy interiors to corner suites.",
+        "She launches from PortMiami in January 2027: 13 decks, 1,358 staterooms and room for 2,716 guests, in 10 stateroom types from cozy interiors to corner suites.",
+        "Beachcomber has 13 decks, 1,358 staterooms and room for 2,716 guests, in 10 stateroom types from cozy interiors to corner suites.",
         "2027-01-09",
       ],
       // Optional 3rd and 4th items: text to use once the date in the 4th has passed.
@@ -473,14 +473,17 @@ export const SHIPS = {
         ["License to Chill Bar and Daiquiri Shack.", "Frozen drinks by the pool."],
         ["Hidden gems.", "Tiki drinks at Polynesian Lounge and the secret Cowboy in the Jungle speakeasy."],
         ["Flip Flop Bar and Hemisphere Dancer.", "Live music, then quiet craft cocktails."],
+        ["LandShark Sports Bar and Hot, Hot, Hot Night Club.", "Big screens and draft beer, then a DJ and a dance floor."],
         ["Club Fuego.", "Latin music and dancing, plus adults-only Fuego After Dark."],
       ],
       play: [
-        ["License to Chill Pool.", "Stadium-style loungers, a waterslide and private cabanas."],
+        ["License to Chill Pool.", "Stadium-style loungers, live music and big screens, with the Tropical Twister waterslide and private cabanas nearby."],
         ["Original production shows.", "Three all-new shows, each running several times a cruise."],
         ["Heroes Hall.", "A space honoring those who serve."],
         ["The Front Yard.", "A relaxed lawn-style bar for spritzes and slow afternoons."],
-        ["Kids, teens and the spa.", "A Teen Club and the Lah De Dah juice bar, plus St. Somewhere Spa & Salon with ocean-view treatment rooms and relaxation lounges."],
+        ["Kids, tweens and the spa.", "Jolly Mon and Parakeets kids' clubs, The Hangout tween lounge and the Lah De Dah juice bar, plus St. Somewhere Spa & Salon with ocean-view treatment rooms and relaxation lounges."],
+        ["Games and fitness.", "Paradise Pickleball at Sea, the Dis 'n Dat Activity Zone, Fin City Arcade, mini golf and the Fins Up! Fitness Center."],
+        ["Margaritaville Casino.", "Table games and slots, with the Players Loyalty Program. Casino play is extra."],
       ],
       nights: [
         ["Red, White & Margaritaville", "Wear red, white and blue. Visit Heroes Hall."],
@@ -491,10 +494,10 @@ export const SHIPS = {
       nightsNote: "Theme nights vary by sailing length.",
     },
     staterooms: [
-      ["Interior.", "Cozy Interior, the best value when you're rarely in the room."],
-      ["Ocean view.", "Partial, Picturesque, Wake and St. Somewhere Premium Ocean View."],
-      ["Balcony.", "Breezy Balcony and Wake View Balcony, your own private sea breeze."],
-      ["Suites.", "Serene Junior, Grand Terrace and Signature Grand Suites, plus The Captain and the Kid and Son of a Son of a Sailor."],
+      ["Interior.", "Cozy Interior, the best value when you're rarely in the room. 515 on board."],
+      ["Ocean view.", "Partial, Picturesque, Wake and St. Somewhere Premium Ocean View. 321 on board."],
+      ["Balcony.", "Breezy Balcony and Wake View Balcony, your own private sea breeze. 464 on board."],
+      ["Suites.", "Serene Junior, Grand Terrace and Signature Grand Suites, plus The Captain and the Kid and Son of a Son of a Sailor. There are 50 Grand Terrace and 8 Signature Grand Suites."],
     ],
     fuelNote: null,
   },
