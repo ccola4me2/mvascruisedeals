@@ -2354,3 +2354,8 @@ Date Detected,Ship,Itinerary,Sailing Date,Room Type,Change Type,Old Price,New Pr
 2026-11-28,Islander,5-Night Key West and Progreso,12/05/26,Suite,INCREASE,999,2199,1200,120
 2026-11-28,Beachcomber,7-Night Eastern Caribbean,01/16/27,Suite,INCREASE,2879,4199,1320,46
 2026-11-28,Beachcomber,7-Night Eastern Caribbean,03/20/27,Suite,INCREASE,1799,2699,900,50
+2026-11-29,Islander,5-Night Mexico Duo,11/30/26,Balcony,DROP,279,229,-50,-18
+2026-11-29,Islander,5-Night Mexico Duo,11/30/26,Suite,DROP,1099,899,-200,-18
+2026-11-29,Islander,4-Night Cozumel Express,04/01/27,Ocean View,INCREASE,379,399,20,5
+2026-11-29,Beachcomber,5-Night Bahamas & Eastern Caribbean,03/06/27,Ocean View,INCREASE,349,359,10,3
+2026-11-29,Beachcomber,"7-Night Key West, Bahamas & Western Caribbean",03/27/27,Ocean View,INCREASE,699,749,50,7
