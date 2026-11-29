@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { diffDays } from "../../lib/guide.js";
 import { WATCH_ENABLED } from "../../lib/watchConfig.js";
+import { guideOffer } from "../../lib/guideOffers.js";
 import { portExcursionUrl, EXCURSION_DISCLOSURE } from "../../lib/excursions";
 
 // Two screen-only cards above the guide pages: how long until sailing (with the
@@ -89,6 +90,7 @@ export function TodayCard({ g, today, sailingId }) {
   if (n < 0) return <OnBoardCard g={g} today={today} />;
   const next = g.ready.countdown.find((c) => c.iso && c.iso >= today && c.iso < g.dep);
   const head = n <= 0 ? "Sailing day" : n === 1 ? "Tomorrow you sail" : n + " days to sail";
+  const offer = n > 0 ? guideOffer(sailingId, g.dep) : null;
   return (
     <div className="gd-today gd-noprint">
       <div className="gd-today-card">
@@ -96,6 +98,12 @@ export function TodayCard({ g, today, sailingId }) {
           <div className="gd-today-count">{head}</div>
           <p className="gd-today-sub">{g.fullTitle}, {g.depLong}</p>
         </div>
+        {offer && (
+          <p className="gd-today-offer">
+            <b>Offer ends {offer.endsLabel}.</b> {offer.text}{" "}
+            <a href={offer.href}>{offer.cta}</a>
+          </p>
+        )}
         {WATCH_ENABLED && sailingId && g.fares && n > 1 && (
           <p>
             <a href={"/sailings/" + sailingId + "/#watch"}>Watch this price</a>: I will email you if a fare for this sailing drops by $50 or more.

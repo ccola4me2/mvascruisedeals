@@ -1482,6 +1482,20 @@
   .gd-today-sub {
     color: #dbe8ee;
   }
+  .gd-today-card .gd-today-offer {
+    padding: 12px 14px;
+    border: 2px solid var(--g-gold);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.08);
+  }
+  .gd-today-offer b {
+    color: var(--g-gold);
+  }
+  .gd-today-offer a {
+    color: var(--g-gold);
+    font-weight: 700;
+    text-decoration: underline;
+  }
   .gd-today-arrival {
     padding: 12px 14px;
     border-radius: 10px;
