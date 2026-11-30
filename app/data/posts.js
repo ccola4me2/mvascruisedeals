@@ -273,7 +273,7 @@ export const posts = [
         t: "ul",
         items: [
           "**Same Boat by Zac Brown:** nightly live music and craft cocktails, the first artist-curated live music venue at sea.",
-          "**Three all-new original shows:** Friday Night Country, Red, White and Margaritaville, and Club Fuego.",
+          "**Three all-new original shows and theme nights:** Friday Night Country, Red, White and Margaritaville, and Club Fuego Night.",
           "**The World's Largest 5 o'Clock Somewhere:** an open-air bar with Boat Drinks and island-inspired bites.",
           "**New Beachcomber restaurants:** F&L Trattoria for Italian and Floridays for Florida tapas and seafood, plus JWB Prime Steakhouse.",
         ],
@@ -513,7 +513,7 @@ export const posts = [
         t: "ul",
         items: [
           "**Two exclusive restaurants:** F&L Trattoria for Italian and Floridays for Florida tapas and seafood.",
-          "**Three original shows:** Friday Night Country, Red, White & Margaritaville, and Club Fuego.",
+          "**Three original shows and theme nights:** Friday Night Country, Red, White & Margaritaville, and Club Fuego Night.",
           "**The World's Largest 5 o'Clock Somewhere,** an open-air bar with Boat Drinks and island-inspired bites.",
           "**Ten stateroom types,** from interiors to corner suites.",
         ],
@@ -584,7 +584,7 @@ export const posts = [
       },
       {
         t: "p",
-        x: "Beachcomber is the largest ship in the fleet, at more than 102,000 gross tons, with 10 stateroom types from cozy interiors to corner suites. Its headline venue is Zac Brown's Same Boat, billed by the cruise line as the first artist-curated live music venue at sea. It also debuts three original shows (Friday Night Country, Red, White & Margaritaville, and Club Fuego) and the World's Largest 5 o'Clock Somewhere bar. Two specialty restaurants, F&L Trattoria and Floridays, are exclusive to Beachcomber.",
+        x: "Beachcomber is the largest ship in the fleet, at more than 102,000 gross tons, with 10 stateroom types from cozy interiors to corner suites. Its headline venue is Zac Brown's Same Boat, billed by the cruise line as the first artist-curated live music venue at sea. It also debuts three original shows and theme nights (Friday Night Country, Red, White & Margaritaville, and Club Fuego Night) and the World's Largest 5 o'Clock Somewhere bar. Two specialty restaurants, F&L Trattoria and Floridays, are exclusive to Beachcomber.",
       },
       {
         t: "p",

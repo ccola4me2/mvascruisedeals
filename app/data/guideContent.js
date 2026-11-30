@@ -444,7 +444,7 @@ export const SHIPS = {
         "He christened Beachcomber in Miami on January 9, 2027, and created Same Boat with the cruise line, the first artist-curated live music venue at sea.",
         "2027-01-09",
       ],
-      ["Three all-new original shows", "Friday Night Country, Red, White & Margaritaville and Club Fuego."],
+      ["Three all-new original shows and theme nights", "Friday Night Country, Red, White & Margaritaville and Club Fuego Night."],
       ["The World's Largest 5 o'Clock Somewhere", "An open-air bar with Boat Drinks and island-inspired bites."],
     ],
     onboard: {
