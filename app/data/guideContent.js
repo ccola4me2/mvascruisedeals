@@ -474,7 +474,6 @@ export const SHIPS = {
         ["Hidden gems.", "Tiki drinks at Polynesian Lounge and the secret Cowboy in the Jungle speakeasy."],
         ["Flip Flop Bar and Hemisphere Dancer.", "Live music, then quiet craft cocktails."],
         ["LandShark Sports Bar and Hot, Hot, Hot Night Club.", "Big screens and draft beer, then a DJ and a dance floor."],
-        ["Club Fuego.", "Latin music and dancing, plus adults-only Fuego After Dark."],
       ],
       play: [
         ["License to Chill Pool.", "Stadium-style loungers and live music, plus the Tropical Twister waterslide and private cabanas."],
