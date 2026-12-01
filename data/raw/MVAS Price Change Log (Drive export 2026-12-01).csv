@@ -2402,3 +2402,8 @@ Date Detected,Ship,Itinerary,Sailing Date,Room Type,Change Type,Old Price,New Pr
 2026-12-01,Islander,5-Night Bahamas Duo,12/14/26,Suite,INCREASE,1349,1399,50,4
 2026-12-01,Islander,7-Night Key West & Mexico,02/20/27,Interior,INCREASE,499,529,30,6
 2026-12-01,Beachcomber,"7-Night Key West, Bahamas & Western Caribbean",03/27/27,Ocean View,INCREASE,749,769,20,3
+2026-12-01,Islander,5-Night Bahamas Duo,12/14/26,Suite,DROP,1399,1349,-50,-4
+2026-12-01,Paradise,4-Night Bahamas Duo,02/22/27,Suite,DROP,1499,1099,-400,-27
+2026-12-01,Islander,4-Night Cozumel Express,12/10/26,Ocean View,INCREASE,349,399,50,14
+2026-12-01,Beachcomber,7-Night Eastern Caribbean,01/16/27,Interior,INCREASE,449,479,30,7
+2026-12-01,Islander,8-Night Mardi Gras Overnight & Mexico,02/07/27,Ocean View,INCREASE,1499,1599,100,7
