@@ -2447,3 +2447,26 @@ Date Detected,Ship,Itinerary,Sailing Date,Room Type,Change Type,Old Price,New Pr
 2026-12-03,Beachcomber,7-Night Eastern Caribbean,01/09/27,Ocean View,INCREASE,1079,1279,200,19
 2026-12-03,Paradise,3-Night Nassau Escape,01/01/27,Suite,INCREASE,999,1299,300,30
 2026-12-03,Paradise,4-Night Bahamas Duo,01/04/27,Ocean View,DROP,199,179,-20,-10
+2026-12-04,Beachcomber,7-Night Eastern Caribbean,01/09/27,Ocean View,DROP,1279,999,-280,-22
+2026-12-04,Islander,5-Night Bahamas Duo 3-Ship Meet-Up ft. Zac Brown Band,01/25/27,Balcony,DROP,1399,1299,-100,-7
+2026-12-04,Islander,5-Night Key West & Grand Bahama,02/15/27,Interior,DROP,599,499,-100,-17
+2026-12-04,Islander,5-Night Key West & Grand Bahama,02/15/27,Ocean View,DROP,699,599,-100,-14
+2026-12-04,Islander,5-Night Key West & Grand Bahama,02/15/27,Suite,DROP,1699,1629,-70,-4
+2026-12-04,Paradise,4-Night Bahamas Duo,01/04/27,Suite,DROP,1099,1079,-20,-2
+2026-12-04,Paradise,3-Night Nassau Escape,01/01/27,Ocean View,DROP,269,249,-20,-7
+2026-12-04,Paradise,3-Night Grand Bahama Escape,12/11/26,Suite,DROP,899,879,-20,-2
+2026-12-04,Islander,4-Night Cozumel Express,12/10/26,Balcony,DROP,299,279,-20,-7
+2026-12-04,Islander,4-Night Cozumel Express,12/19/26,Ocean View,DROP,449,429,-20,-4
+2026-12-04,Islander,5-Night Key West & Grand Bahama,02/15/27,Balcony,DROP,899,879,-20,-2
+2026-12-04,Paradise,3-Night Grand Bahama Escape,12/11/26,Interior,DROP,149,139,-10,-7
+2026-12-04,Paradise,3-Night Grand Bahama Escape,12/11/26,Ocean View,DROP,159,149,-10,-6
+2026-12-04,Paradise,3-Night Grand Bahama Escape,01/29/27,Ocean View,DROP,199,189,-10,-5
+2026-12-04,Islander,5-Night Key West and Progreso,12/05/26,Interior,DROP,189,179,-10,-5
+2026-12-04,Islander,5-Night Key West and Progreso,12/05/26,Ocean View,DROP,199,189,-10,-5
+2026-12-04,Paradise,4-Night Bahamas Duo,03/15/27,Ocean View,INCREASE,289,299,10,3
+2026-12-04,Beachcomber,5-Night Bahamas & Eastern Caribbean,03/06/27,Ocean View,INCREASE,349,359,10,3
+2026-12-04,Paradise,4-Night Bahamas Duo,03/15/27,Interior,INCREASE,269,289,20,7
+2026-12-04,Islander,5-Night Key West and Cozumel,12/23/26,Ocean View,INCREASE,599,629,30,5
+2026-12-04,Beachcomber,7-Night Eastern Caribbean,01/16/27,Interior,INCREASE,449,479,30,7
+2026-12-04,Islander,4-Night Cozumel Express,12/19/26,Interior,INCREASE,349,429,80,23
+2026-12-04,Islander,5-Night Mexico Duo,12/28/26,Balcony,INCREASE,949,1189,240,25
