@@ -26,6 +26,7 @@ export default function sitemap() {
     { path: "/this-week/", priority: 0.8 },
     { path: "/ships/", priority: 0.7 },
     { path: "/zac-brown-nassau/", priority: 0.7 },
+    { path: "/jamaica-excursions/", priority: 0.7 },
     { path: "/privacy/", priority: 0.3 },
     { path: "/cookies/", priority: 0.3 },
   ];

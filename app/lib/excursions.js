@@ -56,3 +56,11 @@ export function portExcursionUrl(portKey) {
 // booked with. Keep both, the first is what makes the link relationship plain.
 export const EXCURSION_DISCLOSURE =
   "Booking through my link supports this site at no extra cost to you. Excursions are booked directly with Shore Excursions Group, a separate company.";
+
+// Brent's own page for a private guided day with Chris in Jamaica (Ocho Rios and Montego Bay only).
+// Returns "" for any other port. Absolute, so it also works in the saved PDF and the guide email.
+export function jamaicaGuideUrl(portKey, ship) {
+  if (portKey !== "Ocho Rios" && portKey !== "Montego Bay") return "";
+  const q = "port=" + encodeURIComponent(portKey) + (ship ? "&ship=" + encodeURIComponent("Margaritaville at Sea " + ship) : "");
+  return "https://mvascruisedeals.com/jamaica-excursions/?" + q + "#request";
+}

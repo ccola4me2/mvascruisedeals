@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { diffDays } from "../../lib/guide.js";
 import { WATCH_ENABLED } from "../../lib/watchConfig.js";
 import { guideOffer } from "../../lib/guideOffers.js";
-import { portExcursionUrl, EXCURSION_DISCLOSURE } from "../../lib/excursions";
+import { portExcursionUrl, jamaicaGuideUrl, EXCURSION_DISCLOSURE } from "../../lib/excursions";
 
 // Two screen-only cards above the guide pages: how long until sailing (with the
 // arrival-day details once it is a week away), and a nudge to keep the guide on
@@ -74,6 +74,14 @@ function OnBoardCard({ g, today }) {
                   <a href={portExcursionUrl(p.key)} target="_blank" rel="noopener">
                     Book excursions<span className="sr-only"> in {p.name}, opens in a new tab</span>
                   </a>
+                  {jamaicaGuideUrl(p.key, g.ship) && (
+                    <>
+                      {" "}
+                      <a href={jamaicaGuideUrl(p.key, g.ship)} target="_blank" rel="noopener">
+                        A private day with Chris<span className="sr-only"> in {p.name}, opens in a new tab</span>
+                      </a>
+                    </>
+                  )}
                 </li>
               ))}
             </ul>

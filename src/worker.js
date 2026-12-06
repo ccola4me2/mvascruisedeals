@@ -16,13 +16,14 @@ import { findItinerary, buildGuide, futureDates } from "../app/lib/guide.js";
 import { buildPlanEmail, buildPlanNotice } from "../app/lib/planEmail.js";
 import { handleWatch, handleStop, checkWatches } from "./watch.js";
 import { handleDigest, handleDigestStop, sendDigests } from "./digest.js";
+import { handleJamaica } from "./jamaica.js";
 
 const CTT_ENDPOINT =
   "https://cttagents.com/api/public/forms/wwwmvascruisedealscom";
 const SITE = "https://mvascruisedeals.com";
 
 // Bumped on deploys so a poll of the endpoint can confirm the new Worker is live.
-const VERSION = "8";
+const VERSION = "9";
 
 export default {
   async fetch(request, env) {
@@ -35,6 +36,9 @@ export default {
     }
     if (url.pathname === "/api/alerts") {
       return handleAlerts(request, env);
+    }
+    if (url.pathname === "/api/jamaica") {
+      return handleJamaica(request, env, helpers);
     }
     if (url.pathname === "/api/watch") {
       return handleWatch(request, env, helpers);

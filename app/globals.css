@@ -6472,3 +6472,344 @@ img {
   .hs-price b { display: inline; margin-right: 6px; }
   .hs-go { grid-column: 2; justify-self: start; }
 }
+
+/* ---------- Jamaica excursions page (/jamaica-excursions/) ---------- */
+.jx-hero {
+  background: linear-gradient(160deg, var(--navy-deep) 0%, var(--navy) 55%, #0b4a63 100%);
+  color: #fff;
+  padding: 56px 0 64px;
+}
+.jx-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 44px;
+  align-items: start;
+}
+.jx-hero h1 {
+  color: #fff;
+  font-size: clamp(2rem, 4.4vw, 3.2rem);
+  line-height: 1.1;
+  margin: 8px 0 12px;
+}
+.jx-recommend {
+  font-family: var(--font-display-stack);
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  color: var(--sun);
+  margin: 0 0 18px;
+}
+.jx-lede {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 34em;
+}
+.jx-points {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0;
+  display: grid;
+  gap: 8px;
+}
+.jx-points li {
+  padding-left: 28px;
+  position: relative;
+  color: #fff;
+}
+.jx-points li::before {
+  content: "\2713";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--sun);
+  font-weight: 800;
+}
+.jx-proof {
+  margin: 22px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.92);
+}
+.jx-proof a {
+  color: var(--sun);
+  font-weight: 700;
+  text-decoration: underline;
+}
+.jx-card {
+  background: #fff;
+  color: var(--navy);
+  border-radius: var(--radius-lg);
+  padding: 26px 26px 22px;
+  box-shadow: var(--shadow);
+  scroll-margin-top: 90px;
+}
+.jx-card h2 {
+  font-size: 1.5rem;
+  margin: 0 0 4px;
+}
+.jx-card-sub {
+  margin: 0 0 18px;
+  color: var(--slate);
+  font-size: 0.95rem;
+}
+.jx-form {
+  display: grid;
+  gap: 14px;
+}
+.jx-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.jx-field label {
+  display: block;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 5px;
+}
+.jx-req,
+.jx-opt {
+  font-weight: 500;
+  font-size: 0.74rem;
+  margin-left: 4px;
+}
+.jx-req {
+  color: #a3271b;
+}
+.jx-opt {
+  color: #6b7a89;
+}
+.jx-field input,
+.jx-field select,
+.jx-field textarea {
+  font: inherit;
+  color: var(--navy);
+  background: #fff;
+  border: 1.5px solid #cfd6dd;
+  border-radius: 10px;
+  padding: 11px 13px;
+  width: 100%;
+  min-height: 46px;
+}
+.jx-field textarea {
+  resize: vertical;
+  min-height: 96px;
+}
+.jx-field input:focus-visible,
+.jx-field select:focus-visible,
+.jx-field textarea:focus-visible {
+  outline: 3px solid var(--ocean);
+  outline-offset: 1px;
+  border-color: var(--ocean);
+}
+.jx-field.has-error input,
+.jx-field.has-error select,
+.jx-field.has-error textarea {
+  border-color: #c0392b;
+  background: #fff8f7;
+}
+.jx-err {
+  margin: 6px 0 0;
+  font-size: 0.85rem;
+  color: #a3271b;
+  font-weight: 600;
+}
+.jx-submit {
+  width: 100%;
+  margin-top: 4px;
+}
+.jx-form .qf-error a {
+  color: #a3271b;
+  font-weight: 700;
+}
+.jx-done {
+  text-align: center;
+  padding: 24px 6px;
+}
+.jx-done:focus {
+  outline: none;
+}
+.jx-done h3 {
+  font-size: 1.5rem;
+  margin: 0 0 10px;
+}
+.jx-steps {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.jx-steps li {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+}
+.jx-steps li span {
+  display: inline-grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--teal);
+  color: #fff;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+.jx-steps h3 {
+  margin: 0 0 6px;
+}
+.jx-steps p {
+  margin: 0;
+  color: var(--slate);
+}
+.jx-feat {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+.jx-reviews {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.jx-review {
+  margin: 0;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px 22px 18px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  border-top: 4px solid var(--sun);
+}
+.jx-review blockquote {
+  margin: 0;
+  line-height: 1.6;
+  color: var(--ink);
+}
+.jx-review--big blockquote {
+  font-size: 1.05rem;
+}
+.jx-review figcaption {
+  margin-top: auto;
+  font-size: 0.9rem;
+  color: var(--slate);
+}
+.jx-review figcaption b {
+  color: var(--navy);
+}
+.jx-review figcaption i {
+  display: block;
+  font-style: normal;
+  font-size: 0.78rem;
+  color: #1a7f5a;
+  font-weight: 700;
+  margin-top: 2px;
+}
+.jx-more {
+  text-align: center;
+  margin: 28px 0 0;
+}
+.jx-fine {
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--slate);
+  margin: 14px auto 0;
+  max-width: 44em;
+}
+.jx-photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+.jx-photos figure {
+  margin: 0;
+}
+.jx-photos img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  display: block;
+}
+.jx-photos figcaption {
+  font-size: 0.8rem;
+  color: var(--slate);
+  margin-top: 6px;
+}
+.jx-grid {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 16px;
+}
+.jx-grid li {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+}
+.jx-grid li:last-child {
+  background: var(--sand);
+  border-style: dashed;
+}
+.jx-grid h3 {
+  margin: 0 0 6px;
+  font-size: 1.1rem;
+}
+.jx-grid p {
+  margin: 0;
+  color: var(--slate);
+  font-size: 0.95rem;
+}
+.jx-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 44px;
+}
+.jx-two p {
+  line-height: 1.65;
+}
+.jx-two a,
+.jx-fine a {
+  color: var(--ocean);
+  font-weight: 600;
+}
+.jx-legal {
+  padding: 28px 0 36px;
+}
+.jx-legal p {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--slate);
+  max-width: 60em;
+}
+@media (max-width: 900px) {
+  .jx-hero-grid,
+  .jx-two,
+  .jx-feat {
+    grid-template-columns: 1fr;
+  }
+  .jx-reviews,
+  .jx-steps {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 520px) {
+  .jx-row {
+    grid-template-columns: 1fr;
+  }
+  .jx-card {
+    padding: 20px 16px 18px;
+  }
+}

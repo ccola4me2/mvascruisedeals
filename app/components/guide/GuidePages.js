@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { BRENT } from "../../data/guideContent.js";
 import { ZBB_UPDATED_LONG } from "../../data/zacBrown";
 import { quoteHref } from "../../lib/quote";
-import { excursionUrl, portExcursionUrl, EXCURSION_DISCLOSURE } from "../../lib/excursions";
+import { excursionUrl, portExcursionUrl, jamaicaGuideUrl, EXCURSION_DISCLOSURE } from "../../lib/excursions";
 
 // The six Letter-size pages of a guide (seven for the Zac Brown meet-up sailings). Pure presentation: every string comes
 // from buildGuide() in app/lib/guide.js.
@@ -122,6 +122,17 @@ export function Page2({ g }) {
                 Book excursions<span className="sr-only"> in {p.name}, opens in a new tab</span>{" "}
                 <span aria-hidden="true">&rarr;</span>
               </a>
+              {jamaicaGuideUrl(p.key, g.ship) && (
+                <a
+                  className="gd-seg-btn gd-seg-btn--alt"
+                  href={jamaicaGuideUrl(p.key, g.ship)}
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Day with Chris<span className="sr-only"> in {p.name}, a private guided day, opens in a new tab</span>{" "}
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+              )}
             </div>
             <div className="gd-port-grid">
               <ul>
