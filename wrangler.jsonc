@@ -32,8 +32,9 @@
   "vars": {
     "QUOTE_NOTIFY_TO": "brentb@cruisestoursandtravel.com",
     "QUOTE_FROM": "MVAS Cruise Deals <noreply@cttagents.com>",
-    // Jamaica excursions form (src/jamaica.js). DRY RUN: emails are logged, not sent, until this is "false".
-    "JAMAICA_DRY_RUN": "true"
+    // Jamaica excursions form (src/jamaica.js). Live: emails send once the JAMAICA_TO_EMAIL secret is set.
+    // Set this back to "true" to log the emails instead of sending them.
+    "JAMAICA_DRY_RUN": "false"
   }
   // RESEND_API_KEY is a secret, set with: wrangler secret put RESEND_API_KEY
   // JAMAICA_TO_EMAIL is a secret too (the guide's address, kept out of the public repo):
