@@ -63,6 +63,12 @@ export default function JamaicaExcursionsPage() {
       <section className="jx-hero">
         <div className="container jx-hero-grid">
           <div className="jx-hero-copy">
+            {chrisLogo && (
+              <p className="jx-hero-logo">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={chrisLogo.src} alt={chrisLogo.alt} width={chrisLogo.width} height={chrisLogo.height} />
+              </p>
+            )}
             <p className="eyebrow eyebrow--light">Ocho Rios and Montego Bay</p>
             <h1>Do you want the best day in Jamaica, with outstanding personal service?</h1>
             <p className="jx-recommend">I recommend Chris.</p>

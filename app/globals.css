@@ -6824,3 +6824,15 @@ img {
   border: 1px solid var(--line);
   box-shadow: var(--shadow-sm);
 }
+.jx-hero-logo {
+  margin: 0 0 18px;
+}
+.jx-hero-logo img {
+  display: block;
+  height: auto;
+  width: 200px;
+  max-width: 60%;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
