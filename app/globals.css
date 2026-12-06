@@ -6908,3 +6908,6 @@ img {
   font-size: 0.85rem;
   color: var(--slate);
 }
+.dl-port-link--pick {
+  font-weight: 800;
+}

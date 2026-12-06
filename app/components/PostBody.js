@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { PORTS } from "../data/guideContent";
-import { portExcursionUrl, EXCURSION_DISCLOSURE } from "../lib/excursions";
+import { portExcursionUrl, jamaicaGuideUrl, EXCURSION_DISCLOSURE } from "../lib/excursions";
 
 // Inline markup: **bold** and [text](url). Internal urls use next/link.
 function Inline({ text }) {
@@ -87,14 +87,25 @@ export default function PostBody({ body }) {
                       <p className="post-port-tip">
                         <strong>Good to know:</strong> {p.tip}
                       </p>
-                      <a
-                        className="btn btn-gold"
-                        href={portExcursionUrl(k)}
-                        target="_blank"
-                        rel="noopener"
-                      >
-                        Book {p.name.split(",")[0]} excursions
-                      </a>
+                      {jamaicaGuideUrl(k) ? (
+                        <a
+                          className="btn btn-gold"
+                          href={jamaicaGuideUrl(k)}
+                          target="_blank"
+                          rel="noopener"
+                        >
+                          A private day with Chris, my pick
+                        </a>
+                      ) : (
+                        <a
+                          className="btn btn-gold"
+                          href={portExcursionUrl(k)}
+                          target="_blank"
+                          rel="noopener"
+                        >
+                          Book {p.name.split(",")[0]} excursions
+                        </a>
+                      )}
                     </article>
                   );
                 })}

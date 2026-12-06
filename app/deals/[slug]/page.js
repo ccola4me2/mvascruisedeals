@@ -10,7 +10,7 @@ import ShareRow from "../../components/ShareRow";
 import GuideCta from "../../components/GuideCta";
 import OfferEnds from "../../components/OfferEnds";
 import { youSave } from "../../lib/dealMoney";
-import { portExcursionUrl, EXCURSION_DISCLOSURE } from "../../lib/excursions";
+import { portExcursionUrl, jamaicaGuideUrl, EXCURSION_DISCLOSURE } from "../../lib/excursions";
 
 const SITE = "https://mvascruisedeals.com";
 
@@ -419,14 +419,25 @@ export default function DealLandingPage({ params }) {
                   <Link href={`/cruises/${p.slug}/`} className="dl-port-link">
                     Explore {p.name.split(",")[0]} &rarr;
                   </Link>
-                  <a
-                    href={portExcursionUrl(p.port)}
-                    className="dl-port-link"
-                    target="_blank"
-                    rel="noopener"
-                  >
-                    Book {p.name.split(",")[0]} excursions &rarr;
-                  </a>
+                  {jamaicaGuideUrl(p.port) ? (
+                    <a
+                      href={jamaicaGuideUrl(p.port)}
+                      className="dl-port-link dl-port-link--pick"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      A private day with Chris, my pick &rarr;
+                    </a>
+                  ) : (
+                    <a
+                      href={portExcursionUrl(p.port)}
+                      className="dl-port-link"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      Book {p.name.split(",")[0]} excursions &rarr;
+                    </a>
+                  )}
                 </article>
               ))}
             </div>
