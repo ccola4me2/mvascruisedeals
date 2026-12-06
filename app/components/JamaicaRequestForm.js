@@ -226,6 +226,10 @@ export default function JamaicaRequestForm() {
         {status === "sending" ? "Sending..." : "Send my request to Chris"}
       </button>
       <p className="qf-note">Your request goes to Chris, with a copy to Brent Beasley. No payment is taken on this page.</p>
+      <p className="jx-ack">
+        You are arranging your excursion directly with Chris Jamaica Tours, an independent business. Brent Beasley and Cruises
+        Tours and Travel are not affiliated with it and are not responsible for it. <a href="#terms">Read the full notice</a>.
+      </p>
       <p className="form-privacy">
         Your details are used only to arrange your excursion. See my <a href="/privacy/">Privacy Policy</a>.
       </p>
