@@ -149,15 +149,6 @@ export default function JamaicaExcursionsPage() {
               </figure>
             ))}
           </div>
-          <p className="jx-more">
-            <a className="btn btn-outline" href={FB_REVIEWS_URL} target="_blank" rel="noopener">
-              Read all the reviews on Facebook<span className="sr-only"> (opens in a new tab)</span>
-            </a>
-          </p>
-          <p className="jx-fine">
-            Reviews are quoted word for word from Chris Jamaica Tours&apos; public Facebook page, with last names shortened.
-            Words left out are marked with an ellipsis.
-          </p>
         </div>
       </section>
 
