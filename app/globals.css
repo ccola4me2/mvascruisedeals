@@ -6855,3 +6855,49 @@ img {
   background: #fff;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
 }
+.jx-agree {
+  background: #f6f9fb;
+  border: 1.5px solid #cfd6dd;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+.jx-agree.has-error {
+  border-color: #c0392b;
+  background: #fff8f7;
+}
+.jx-agree label {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--navy);
+  cursor: pointer;
+}
+.jx-agree input[type="checkbox"] {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  accent-color: var(--ocean);
+}
+.jx-agree input[type="checkbox"]:focus-visible {
+  outline: 3px solid var(--ocean);
+  outline-offset: 2px;
+}
+.jx-agree a {
+  color: var(--ocean);
+  font-weight: 700;
+  text-decoration: underline;
+}
+.jx-terms {
+  max-width: 760px;
+}
+.jx-terms p {
+  line-height: 1.7;
+  margin: 0 0 16px;
+}
+.jx-terms .jx-terms-fine {
+  font-size: 0.85rem;
+  color: var(--slate);
+}

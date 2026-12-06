@@ -117,6 +117,11 @@ export function validate(input, nowMs) {
 
   clean.notes = text(src.notes, LIMITS.notes);
 
+  // The guest must tick the box confirming they read the notice (booking directly with Chris,
+  // not affiliated with Brent or Cruises Tours and Travel, release of liability).
+  clean.agreed = src.agree === true || src.agree === "true" || src.agree === "yes";
+  if (!clean.agreed) errors.agree = "Please tick the box to confirm you have read the notice.";
+
   return { ok: Object.keys(errors).length === 0, errors, clean };
 }
 
@@ -142,6 +147,7 @@ function rows(clean) {
     ["Ages of children", clean.ages || "None given"],
     ["Excursion", clean.excursion],
     ["Anything else", clean.notes || "Nothing added"],
+    ["Notice accepted", "Yes, the guest ticked the box to confirm they are booking directly with Chris Jamaica Tours and read the Important notice (mvascruisedeals.com/jamaica-excursions/terms/)"],
   ];
 }
 

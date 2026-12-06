@@ -22,6 +22,7 @@ export const JX_EXCURSIONS = [
 ];
 const CHRIS_PHONE = "876-441-3216";
 const FIELDS = ["name", "email", "phone", "ship", "date", "port", "guests", "ages", "excursion", "notes"];
+const ALL = [...FIELDS, "agree"];
 const EMAIL_RE = /^[^\s@<>(),;:"]+@[^\s@<>(),;:"]+\.[^\s@<>(),;:"]{2,}$/;
 const PHONE_RE = /^[0-9+().\-\s]{5,30}$/;
 
@@ -48,12 +49,13 @@ function check(field, v, min) {
     if (!/^\d{1,3}$/.test(v) || Number(v) < 1 || Number(v) > 30) return "Please enter a number of guests from 1 to 30.";
   }
   if (field === "excursion" && !v) return "Please choose an excursion.";
+  if (field === "agree" && v !== "yes") return "Please tick the box to confirm you have read the notice.";
   return "";
 }
 
 export default function JamaicaRequestForm() {
   const [values, setValues] = useState({
-    name: "", email: "", phone: "", ship: "", date: "", port: "", guests: "2", ages: "", excursion: "", notes: "",
+    name: "", email: "", phone: "", ship: "", date: "", port: "", guests: "2", ages: "", excursion: "", notes: "", agree: "",
   });
   const [errors, setErrors] = useState({});
   const [status, setStatus] = useState("idle"); // idle | sending | done | error
@@ -99,7 +101,7 @@ export default function JamaicaRequestForm() {
     if (status === "sending") return;
     const found = {};
     let first = null;
-    FIELDS.forEach((f) => {
+    ALL.forEach((f) => {
       const m = check(f, values[f], min);
       if (m) {
         found[f] = m;
@@ -114,6 +116,7 @@ export default function JamaicaRequestForm() {
     }
     const data = { t: loadedAt.current, company_website: formRef.current.elements.company_website.value };
     FIELDS.forEach((f) => (data[f] = values[f].trim()));
+    data.agree = values.agree === "yes";
     setStatus("sending");
     setFailMsg("");
     try {
@@ -222,14 +225,39 @@ export default function JamaicaRequestForm() {
       {/* Honeypot: hidden from people and screen readers; bots tend to fill it in. */}
       <input type="text" name="company_website" tabIndex={-1} autoComplete="off" className="qf-hp" aria-hidden="true" defaultValue="" />
 
+      <div className={"jx-agree" + (errors.agree ? " has-error" : "")}>
+        <label>
+          <input
+            type="checkbox"
+            id="jx-agree"
+            name="agree"
+            checked={values.agree === "yes"}
+            onChange={(e) => {
+              const val = e.target.checked ? "yes" : "";
+              setValues((v) => ({ ...v, agree: val }));
+              if (errors.agree) setErrors((er) => ({ ...er, agree: check("agree", val, min) }));
+            }}
+            aria-invalid={errors.agree ? "true" : undefined}
+            aria-describedby={errors.agree ? "jx-agree-err" : undefined}
+          />
+          <span>
+            I have read and agree to the{" "}
+            <a href="/jamaica-excursions/terms/" target="_blank" rel="noopener">
+              Important notice<span className="sr-only"> (opens in a new tab)</span>
+            </a>
+            . I am booking directly with Chris Jamaica Tours, an independent business that is not affiliated with Brent
+            Beasley or Cruises Tours and Travel, and I release them from any claim connected with my excursion.
+          </span>
+        </label>
+        {errors.agree ? (
+          <p className="jx-err" id="jx-agree-err">{errors.agree}</p>
+        ) : null}
+      </div>
+
       <button type="submit" className="btn btn-primary btn-lg jx-submit" disabled={status === "sending"}>
         {status === "sending" ? "Sending..." : "Send my request to Chris"}
       </button>
       <p className="qf-note">Your request goes to Chris, with a copy to Brent Beasley. No payment is taken on this page.</p>
-      <p className="jx-ack">
-        You are arranging your excursion directly with Chris Jamaica Tours, an independent business. Brent Beasley and Cruises
-        Tours and Travel are not affiliated with it and are not responsible for it. <a href="#terms">Read the full notice</a>.
-      </p>
       <p className="form-privacy">
         Your details are used only to arrange your excursion. See my <a href="/privacy/">Privacy Policy</a>.
       </p>
