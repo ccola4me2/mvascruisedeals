@@ -49,10 +49,11 @@ export function buildPlanEmail({ name, g, url, alerts, quoteUrl }) {
     "On a computer, choose Save as PDF at the top of the guide to keep a " + pageWord + " copy.",
     "",
     "Your ports, with a link to book excursions for each:",
-    ...g.ports.map((p) => "- " + p.name + ": " + portExcursionUrl(p.key)),
-    ...g.ports
-      .filter((p) => jamaicaGuideUrl(p.key, g.ship))
-      .map((p) => "A private guided day with Chris in " + p.name + " (I recommend him): " + jamaicaGuideUrl(p.key, g.ship)),
+    ...g.ports.map((p) =>
+      jamaicaGuideUrl(p.key, g.ship)
+        ? "- " + p.name + ": a private guided day with Chris, who I recommend: " + jamaicaGuideUrl(p.key, g.ship)
+        : "- " + p.name + ": " + portExcursionUrl(p.key)
+    ),
     "More shore excursions: " + excursionUrl("/"),
     EXCURSION_DISCLOSURE,
     "",
@@ -94,7 +95,11 @@ export function buildPlanEmail({ name, g, url, alerts, quoteUrl }) {
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:14px;line-height:1.5;">
 ${g.ports
   .map(
-    (p) => `<tr><td style="padding:5px 0;border-top:1px solid #eadfca;">${esc(p.name)}</td><td align="right" style="padding:5px 0;border-top:1px solid #eadfca;white-space:nowrap;"><a href="${esc(portExcursionUrl(p.key))}" style="color:${NAVY};font-weight:700;font-size:13px;text-decoration:underline;">Book excursions &rarr;</a>${jamaicaGuideUrl(p.key, g.ship) ? `<br><a href="${esc(jamaicaGuideUrl(p.key, g.ship))}" style="color:${NAVY};font-weight:700;font-size:13px;text-decoration:underline;">A private day with Chris &rarr;</a>` : ""}</td></tr>`
+    (p) => `<tr><td style="padding:5px 0;border-top:1px solid #eadfca;">${esc(p.name)}</td><td align="right" style="padding:5px 0;border-top:1px solid #eadfca;white-space:nowrap;">${
+      jamaicaGuideUrl(p.key, g.ship)
+        ? `<a href="${esc(jamaicaGuideUrl(p.key, g.ship))}" style="display:inline-block;background:#f6bf45;color:${NAVY};font-weight:800;font-size:13px;text-decoration:none;padding:5px 12px;border-radius:999px;">A private day with Chris &rarr;</a>`
+        : `<a href="${esc(portExcursionUrl(p.key))}" style="color:${NAVY};font-weight:700;font-size:13px;text-decoration:underline;">Book excursions &rarr;</a>`
+    }</td></tr>`
   )
   .join("")}
 </table>

@@ -113,23 +113,24 @@ export function Page2({ g }) {
                 {p.mood}
                 {p.overnight ? " (overnight)" : ""}
               </span>
-              <a
-                className="gd-seg-btn"
-                href={portExcursionUrl(p.key)}
-                target="_blank"
-                rel="noopener"
-              >
-                Book excursions<span className="sr-only"> in {p.name}, opens in a new tab</span>{" "}
-                <span aria-hidden="true">&rarr;</span>
-              </a>
-              {jamaicaGuideUrl(p.key, g.ship) && (
+              {jamaicaGuideUrl(p.key, g.ship) ? (
                 <a
-                  className="gd-seg-btn gd-seg-btn--alt"
+                  className="gd-seg-btn gd-seg-btn--pick"
                   href={jamaicaGuideUrl(p.key, g.ship)}
                   target="_blank"
                   rel="noopener"
                 >
-                  Day with Chris<span className="sr-only"> in {p.name}, a private guided day, opens in a new tab</span>{" "}
+                  A private day with Chris<span className="sr-only"> in {p.name}, recommended, opens in a new tab</span>{" "}
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+              ) : (
+                <a
+                  className="gd-seg-btn"
+                  href={portExcursionUrl(p.key)}
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Book excursions<span className="sr-only"> in {p.name}, opens in a new tab</span>{" "}
                   <span aria-hidden="true">&rarr;</span>
                 </a>
               )}

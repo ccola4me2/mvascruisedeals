@@ -71,16 +71,15 @@ function OnBoardCard({ g, today }) {
               {g.ports.map((p) => (
                 <li key={p.n}>
                   {p.name}{" "}
-                  <a href={portExcursionUrl(p.key)} target="_blank" rel="noopener">
-                    Book excursions<span className="sr-only"> in {p.name}, opens in a new tab</span>
-                  </a>
-                  {jamaicaGuideUrl(p.key, g.ship) && (
-                    <>
-                      {" "}
-                      <a href={jamaicaGuideUrl(p.key, g.ship)} target="_blank" rel="noopener">
-                        A private day with Chris<span className="sr-only"> in {p.name}, opens in a new tab</span>
-                      </a>
-                    </>
+                  {jamaicaGuideUrl(p.key, g.ship) ? (
+                    <a href={jamaicaGuideUrl(p.key, g.ship)} target="_blank" rel="noopener">
+                      <b>A private day with Chris</b>
+                      <span className="sr-only"> in {p.name}, recommended, opens in a new tab</span>
+                    </a>
+                  ) : (
+                    <a href={portExcursionUrl(p.key)} target="_blank" rel="noopener">
+                      Book excursions<span className="sr-only"> in {p.name}, opens in a new tab</span>
+                    </a>
                   )}
                 </li>
               ))}
