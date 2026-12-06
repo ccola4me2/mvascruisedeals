@@ -2034,7 +2034,7 @@ Date Detected,Ship,Itinerary,Sailing Date,Room Type,Change Type,Old Price,New Pr
 2026-11-16,Islander,5-Night Mexico Duo,11/30/26,Balcony,DROP,349,299,-50,-14
 2026-11-16,Islander,5-Night Key West and Progreso,12/05/26,Ocean View,DROP,499,449,-50,-10
 2026-11-16,Paradise,5-Night Grand Turk & Bahamas,01/17/27,Ocean View,DROP,399,349,-50,-13
-2026-11-16,Islander,|,01/30/27,Interior,DROP,599,549,-50,-8
+2026-11-16,Islander,8-Night Jamaica & Western Caribbean,01/30/27,Interior,DROP,599,549,-50,-8
 2026-11-16,Islander,4-Night Cozumel Express,04/15/27,Suite,DROP,849,799,-50,-6
 2026-11-16,Beachcomber,5-Night Bahamas & Eastern Caribbean,03/06/27,Interior,DROP,399,349,-50,-13
 2026-11-16,Islander,5-Night Key West and Progreso,12/05/26,Suite,DROP,1469,1429,-40,-3
@@ -2331,10 +2331,10 @@ Date Detected,Ship,Itinerary,Sailing Date,Room Type,Change Type,Old Price,New Pr
 2026-11-27,Paradise,3-Night Grand Bahama Escape,04/09/27,Interior,DROP,210,209,-1,0
 2026-11-27,Paradise,3-Night Grand Bahama Escape,04/09/27,Ocean View,DROP,240,239,-1,0
 2026-11-27,Paradise,3-Night Grand Bahama Escape,04/09/27,Suite,DROP,900,899,-1,0
-2026-11-27,Paradise,3-Night Grand Bahama Escape,04/16/27,Interior,DROP,200,199,-1,0
+2026-11-27,Paradise,3-Night Grand Bahama Escape,04/16/27,Interior,DROP,200,199,-1,-1
 2026-11-27,Paradise,3-Night Grand Bahama Escape,04/16/27,Ocean View,DROP,220,219,-1,0
 2026-11-27,Paradise,3-Night Grand Bahama Escape,04/16/27,Suite,DROP,850,849,-1,0
-2026-11-27,Paradise,2-Night Grand Bahama Getaway,04/30/27,Interior,DROP,200,199,-1,0
+2026-11-27,Paradise,2-Night Grand Bahama Getaway,04/30/27,Interior,DROP,200,199,-1,-1
 2026-11-27,Paradise,2-Night Grand Bahama Getaway,04/30/27,Ocean View,DROP,220,219,-1,0
 2026-11-27,Paradise,2-Night Grand Bahama Getaway,04/30/27,Suite,DROP,800,799,-1,0
 2026-11-27,Islander,5-Night Mexico Duo,11/30/26,Suite,INCREASE,599,1799,1200,200
@@ -2480,3 +2480,6 @@ Date Detected,Ship,Itinerary,Sailing Date,Room Type,Change Type,Old Price,New Pr
 2026-12-05,Islander,5-Night Key West and Progreso,02/27/27,Balcony,INCREASE,549,569,20,4
 2026-12-05,Islander,8-Night Mardi Gras Overnight & Mexico,02/07/27,Ocean View,INCREASE,1499,1599,100,7
 2026-12-05,Paradise,3-Night Grand Bahama Escape,12/18/26,Suite,INCREASE,699,999,300,43
+2026-12-06,Paradise,4-Night Bahamas Duo,12/28/26,Interior,INCREASE,499,529,30,6
+2026-12-06,Islander,7-Night Key West & Mexico,02/20/27,Suite,INCREASE,1899,1949,50,3
+2026-12-06,Beachcomber,"7-Night Key West, Bahamas & Western Caribbean",03/27/27,Ocean View,DROP,769,749,-20,-3
