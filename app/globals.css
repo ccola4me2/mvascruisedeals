@@ -5068,6 +5068,13 @@ img {
   line-height: 1.5;
   color: rgba(255, 255, 255, 0.72);
 }
+.dest-excursions--chris {
+  box-shadow: 0 0 0 3px var(--sun), var(--shadow);
+}
+.dest-excursions--chris .dest-excursions-note a {
+  color: var(--sun);
+  text-decoration: underline;
+}
 @media (max-width: 600px) {
   .dest-excursions {
     padding: 26px 20px;

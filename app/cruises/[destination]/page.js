@@ -5,7 +5,7 @@ import { destinations, getDestination } from "../../data/destinations";
 import { sailings } from "../../data/sailings";
 import { quoteHref, CONTACT } from "../../lib/quote";
 import GuideCta from "../../components/GuideCta";
-import { portExcursionUrl, EXCURSION_DISCLOSURE } from "../../lib/excursions";
+import { portExcursionUrl, jamaicaGuideUrl, EXCURSION_DISCLOSURE } from "../../lib/excursions";
 
 const MONTHS = [
   "Jan", "Feb", "Mar", "Apr", "May", "Jun",
@@ -167,6 +167,28 @@ export default function DestinationPage({ params }) {
                 </div>
               ))}
             </div>
+
+            {jamaicaGuideUrl(d.port) && (
+              <div className="dest-excursions dest-excursions--chris">
+                <div>
+                  <p className="eyebrow eyebrow--light">My pick for {short}</p>
+                  <h3>A private guided day with Chris</h3>
+                  <p>
+                    Do you want the best day in Jamaica, with outstanding personal service? I recommend Chris. Tell him
+                    which excursion you have in mind and he will contact you directly to plan it. No payment is taken on
+                    the request page.
+                  </p>
+                  <a href={jamaicaGuideUrl(d.port)} className="btn btn-gold btn-lg">
+                    Request your day with Chris
+                  </a>
+                  <p className="dest-excursions-note">
+                    Chris Jamaica Tours is an independent business, not affiliated with Brent Beasley or Cruises Tours and
+                    Travel. You book directly with Chris.{" "}
+                    <a href="/jamaica-excursions/terms/">Read the full notice</a>.
+                  </p>
+                </div>
+              </div>
+            )}
 
             <div className="dest-excursions">
               <div>
