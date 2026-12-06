@@ -6813,3 +6813,14 @@ img {
     padding: 20px 16px 18px;
   }
 }
+.jx-logo {
+  margin: 0 0 14px;
+}
+.jx-logo img {
+  display: block;
+  height: auto;
+  max-width: 220px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
+}

@@ -6,3 +6,6 @@
 //   { src: "/jamaica/blue-hole.jpg", alt: "The Blue Hole near Ocho Rios", credit: "Chris Jamaica Tours" },
 
 export const jamaicaPhotos = [];
+
+// Chris's logo (from his Facebook profile picture), shown in "Meet Chris". Hidden if set to null.
+export const chrisLogo = { src: "/jamaica/chris-logo.jpg", alt: "Chris Jamaica Tours logo: Explore the island", width: 220, height: 83 };

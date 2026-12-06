@@ -1,6 +1,6 @@
 import JamaicaRequestForm from "../components/JamaicaRequestForm";
 import { jamaicaReviews, FB_REVIEWS_URL, FB_REVIEWS_SUMMARY } from "../data/jamaicaReviews";
-import { jamaicaPhotos } from "../data/jamaicaPhotos";
+import { jamaicaPhotos, chrisLogo } from "../data/jamaicaPhotos";
 
 const PATH = "/jamaica-excursions/";
 const DESC =
@@ -200,6 +200,12 @@ export default function JamaicaExcursionsPage() {
           <div>
             <p className="eyebrow">Your guide</p>
             <h2>Meet Chris</h2>
+            {chrisLogo && (
+              <p className="jx-logo">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={chrisLogo.src} alt={chrisLogo.alt} width={chrisLogo.width} height={chrisLogo.height} />
+              </p>
+            )}
             <p>
               Chris runs Chris Jamaica Tours and offers personal guided tours of Jamaica from Ocho Rios and Montego Bay.
               You deal with him directly, from your first message to your day in port.
