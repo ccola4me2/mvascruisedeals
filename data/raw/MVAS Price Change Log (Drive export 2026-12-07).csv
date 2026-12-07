@@ -2483,3 +2483,7 @@ Date Detected,Ship,Itinerary,Sailing Date,Room Type,Change Type,Old Price,New Pr
 2026-12-06,Paradise,4-Night Bahamas Duo,12/28/26,Interior,INCREASE,499,529,30,6
 2026-12-06,Islander,7-Night Key West & Mexico,02/20/27,Suite,INCREASE,1899,1949,50,3
 2026-12-06,Beachcomber,"7-Night Key West, Bahamas & Western Caribbean",03/27/27,Ocean View,DROP,769,749,-20,-3
+2026-12-07,Paradise,4-Night Bahamas Duo,12/28/26,Interior,DROP,529,499,-30,-6
+2026-12-07,Islander,4-Night Cozumel Express,12/19/26,Ocean View,DROP,429,419,-10,-2
+2026-12-07,Islander,7-Night Jamaica & Western Caribbean,01/09/27,Interior,DROP,529,449,-80,-15
+2026-12-07,Islander,5-Night Mexico Duo,12/28/26,Balcony,INCREASE,1189,1199,10,1
