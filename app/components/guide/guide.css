@@ -1366,6 +1366,15 @@
   line-height: 1.3;
   color: #2d4a58;
 }
+.gd-fares-grid em {
+  flex: 1 0 100%;
+  margin-top: 2px;
+  font-style: normal;
+  font-size: 10px;
+  line-height: 1.25;
+  font-weight: 700;
+  color: var(--g-teal);
+}
 .gd-fares .gd-small {
   margin-top: 7px;
 }
@@ -1589,6 +1598,7 @@
   }
   .gd-read .gd-page .gd-fares-grid span,
   .gd-read .gd-page .gd-fares-grid i,
+  .gd-read .gd-page .gd-fares-grid em,
   .gd-read .gd-page .gd-fares-watch,
   .gd-read .gd-page .gd-fares-head span {
     font-size: 13.5px;

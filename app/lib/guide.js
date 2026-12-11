@@ -226,10 +226,20 @@ function fareLadder(it, dep, today) {
     if (d === 0) return "Same as " + rooms[i - 1];
     return d > 0 ? "+" + usd(d) + " vs " + rooms[i - 1] : usd(-d) + " less than " + rooms[i - 1];
   };
+  // The lowest this category has been since the daily fare check began, only when the log
+  // shows it. A fare that is above its low says what the low was and when; a fare that is
+  // at its low says so. Nothing is printed for a category with no tracked low.
+  const lowText = (room) => {
+    const [now, , , lo, loDate] = row[room];
+    if (lo == null) return "";
+    if (lo < now) return "Lowest tracked " + usd(lo) + (loDate ? ", " + shortDate(loDate) : "");
+    return "At its lowest tracked price";
+  };
   const rows = rooms.map((room, i) => ({
     room,
     price: usd(row[room][0]),
     step: i ? stepText(i) : "Lowest fare",
+    low: lowText(room),
   }));
   let move = null;
   let best = 0;
@@ -242,18 +252,10 @@ function fareLadder(it, dep, today) {
       move = room + " is " + (d < 0 ? "down " : "up ") + usd(Math.abs(d)) + " since " + shortDate(since) + ".";
     }
   });
-  let low = null;
-  const [now, , , lo, loDate] = row[rooms[0]];
-  if (lo != null && lo < now) {
-    low = "The lowest " + rooms[0] + " fare I have tracked was " + usd(lo) + ", first seen " + shortDate(loDate) + ".";
-  } else if (lo != null && loDate && lo === now) {
-    low = "The " + rooms[0] + " fare is at its lowest tracked price right now.";
-  }
   return {
     asOf: longDate(FARES_AS_OF),
     rows,
     move,
-    low,
     note: "Per person, taxes and fees included. Sold-out categories are left out. Fares change daily, so call or text me for today's price.",
   };
 }
