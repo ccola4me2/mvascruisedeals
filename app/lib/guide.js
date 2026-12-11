@@ -232,8 +232,8 @@ function fareLadder(it, dep, today) {
   const lowText = (room) => {
     const [now, , , lo, loDate] = row[room];
     if (lo == null) return "";
-    if (lo < now) return "Lowest tracked " + usd(lo) + (loDate ? ", " + shortDate(loDate) : "");
-    return "At its lowest tracked price";
+    if (lo < now) return "Lowest seen " + usd(lo) + (loDate ? ", " + shortDate(loDate) : "");
+    return "At its lowest seen";
   };
   const rows = rooms.map((room, i) => ({
     room,
