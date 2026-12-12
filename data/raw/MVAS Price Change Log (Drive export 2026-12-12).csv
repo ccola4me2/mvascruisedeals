@@ -2686,3 +2686,6 @@ Date Detected,Ship,Itinerary,Sailing Date,Room Type,Change Type,Old Price,New Pr
 2026-12-11,Paradise,3-Night Nassau Escape,04/02/27,Ocean View,INCREASE,249,259,10,4
 2026-12-11,Paradise,3-Night Nassau Escape,04/02/27,Interior,INCREASE,239,249,10,4
 2026-12-11,Paradise,3-Night Grand Bahama Escape,04/16/27,Interior,INCREASE,199,209,10,5
+2026-12-12,Beachcomber,7-Night Eastern Caribbean,01/09/27,Balcony,DROP,2499,2399,-100,-4
+2026-12-12,Beachcomber,7-Night Eastern Caribbean,04/03/27,Ocean View,INCREASE,699,749,50,7
+2026-12-12,Paradise,4-Night Bahamas Duo,01/04/27,Interior,INCREASE,199,229,30,15
