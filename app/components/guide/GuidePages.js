@@ -4,6 +4,8 @@ import { useEffect, useState } from "react";
 import { BRENT } from "../../data/guideContent.js";
 import { ZBB_UPDATED_LONG } from "../../data/zacBrown";
 import { quoteHref } from "../../lib/quote";
+import { WATCH_ENABLED } from "../../lib/watchConfig.js";
+import { DROP_MIN, usd } from "../../lib/watch.js";
 import { excursionUrl, portExcursionUrl, jamaicaGuideUrl, EXCURSION_DISCLOSURE } from "../../lib/excursions";
 
 // The six Letter-size pages of a guide (seven for the Zac Brown meet-up sailings). Pure presentation: every string comes
@@ -231,15 +233,14 @@ function Fares({ f }) {
             <span>{r.room}</span>
             <strong>{r.price}</strong>
             <i>{r.step}</i>
+            {r.low && <em>{r.low}</em>}
           </li>
         ))}
       </ul>
       <p className="gd-small">{f.note}</p>
-      {(f.move || f.low) && (
-        <p className="gd-fares-watch">
-          <b>Price watch:</b> {f.move} {f.low} Full fare history: {BRENT.site}/trends
-        </p>
-      )}
+      <p className="gd-fares-watch">
+        <b>Price watch:</b> {f.move ? f.move + " " : ""}Full fare history: {BRENT.site}/trends
+      </p>
     </div>
   );
 }
@@ -426,6 +427,9 @@ export function Page6({ g }) {
   const when = g.depLong.replace(/^\w+, /, "");
   const quoteUrl =
     "https://" + BRENT.site + quoteHref({ ship: g.ship, cruise: g.fullTitle, when });
+  // The free "email me if this fare drops" form lives on this sailing's page. Only offered
+  // while the form is on and there are fresh fares to watch, like the screen-only card.
+  const watchUrl = WATCH_ENABLED && g.fares ? "/sailings/" + g.id + "/#watch" : "";
   const textUrl =
     "sms:" + BRENT.phoneHref.replace("tel:", "") + "?&body=" +
     encodeURIComponent(
@@ -483,6 +487,15 @@ export function Page6({ g }) {
             <p>
               Cabins and rates change. Reserve now and I will keep watching the fare
               for drops and new promos after you book.
+              {watchUrl && (
+                <>
+                  {" "}Not ready yet? Get a free email if a fare for this sailing drops
+                  by {usd(DROP_MIN)} or more:{" "}
+                  <a href={"https://" + BRENT.site + watchUrl} target="_blank" rel="noopener">
+                    {BRENT.site + watchUrl.replace("#watch", "")}
+                  </a>
+                </>
+              )}
             </p>
           </div>
         </div>

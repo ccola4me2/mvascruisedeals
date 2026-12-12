@@ -2,7 +2,8 @@
 // departure date. This is the data behind the cruise guide builder (/plan/ and
 // /guide/).
 //
-// Pulled from the cruise line's reservations site on 2026-10-13 (Paradise = 61,
+// Pulled from the cruise line's reservations site on 2026-10-13 and rechecked on 2026-12-11, when one date had been
+// removed (Paradise = 61,
 // Islander = 77, Beachcomber = 102 at reservations.margaritavilleatsea.com/v3/
 // select-date?cruise_ids=<id>). Each card states its departing port and its own
 // port list, so ports are per variant, never a union across variants. Ports are
@@ -25,7 +26,7 @@
 // three ship pages, regenerate this file, and spot-check counts against each
 // card's "N AVAILABLE DATES" label.
 
-export const ITINERARIES_UPDATED = "2026-10-13";
+export const ITINERARIES_UPDATED = "2026-12-11";
 
 export const itineraries = [
   {"ship": "Beachcomber", "frm": "Galveston, TX", "nights": 4, "name": "Cozumel Express", "note": "", "arrive": null, "ports": ["Cozumel"], "dates": ["2027-10-04"], "id": "beachcomber-galveston-4-cozumel-express--coz"},
@@ -106,7 +107,7 @@ export const itineraries = [
   {"ship": "Paradise", "frm": "Palm Beach, FL", "nights": 2, "name": "Grand Bahama Getaway", "note": "", "arrive": null, "ports": ["Grand Bahama"], "dates": ["2027-01-15", "2027-02-12", "2027-03-05", "2027-04-30", "2027-08-20"], "id": "paradise-palm-beach-2-grand-bahama-getaway--gb"},
   {"ship": "Paradise", "frm": "Palm Beach, FL", "nights": 2, "name": "Nassau Getaway", "note": "", "arrive": null, "ports": ["Nassau"], "dates": ["2027-09-24", "2027-11-26"], "id": "paradise-palm-beach-2-nassau-getaway--nas"},
   {"ship": "Paradise", "frm": "Palm Beach, FL", "nights": 3, "name": "Nassau Escape", "note": "", "arrive": null, "ports": ["Nassau"], "dates": ["2026-10-09", "2026-10-27", "2026-10-30", "2026-11-13", "2026-12-04", "2026-12-21", "2027-01-01", "2027-02-19", "2027-04-02", "2027-04-23", "2027-05-07", "2027-05-28", "2027-06-18", "2027-07-09", "2027-07-23", "2027-08-13", "2027-09-10", "2027-10-08", "2027-10-22", "2027-11-12", "2027-11-19", "2027-12-03", "2027-12-10", "2027-12-31"], "id": "paradise-palm-beach-3-nassau-escape--nas"},
-  {"ship": "Paradise", "frm": "Palm Beach, FL", "nights": 3, "name": "Grand Bahama Escape", "note": "", "arrive": null, "ports": ["Grand Bahama"], "dates": ["2026-10-12", "2026-11-06", "2026-11-20", "2026-11-27", "2026-12-11", "2026-12-18", "2027-01-08", "2027-01-22", "2027-01-29", "2027-02-05", "2027-02-26", "2027-03-12", "2027-03-19", "2027-03-26", "2027-04-09", "2027-04-16", "2027-05-14", "2027-05-21", "2027-06-04", "2027-06-11", "2027-06-25", "2027-07-02", "2027-07-16", "2027-07-30", "2027-08-06", "2027-08-30", "2027-09-17", "2027-10-01", "2027-10-15", "2027-12-17", "2027-12-20"], "id": "paradise-palm-beach-3-grand-bahama-escape--gb"},
+  {"ship": "Paradise", "frm": "Palm Beach, FL", "nights": 3, "name": "Grand Bahama Escape", "note": "", "arrive": null, "ports": ["Grand Bahama"], "dates": ["2026-10-12", "2026-11-06", "2026-11-20", "2026-11-27", "2026-12-11", "2026-12-18", "2027-01-08", "2027-01-22", "2027-01-29", "2027-02-05", "2027-02-26", "2027-03-12", "2027-03-19", "2027-03-26", "2027-04-09", "2027-04-16", "2027-05-14", "2027-05-21", "2027-06-04", "2027-06-11", "2027-06-25", "2027-07-02", "2027-07-30", "2027-08-06", "2027-08-30", "2027-09-17", "2027-10-01", "2027-10-15", "2027-12-17", "2027-12-20"], "id": "paradise-palm-beach-3-grand-bahama-escape--gb"},
   {"ship": "Paradise", "frm": "Palm Beach, FL", "nights": 3, "name": "Bahamas Duo", "note": "", "arrive": null, "ports": ["Bimini", "Nassau"], "dates": ["2027-08-27"], "id": "paradise-palm-beach-3-bahamas-duo--bim-nas"},
   {"ship": "Paradise", "frm": "Palm Beach, FL", "nights": 4, "name": "Key West & Grand Bahama", "note": "", "arrive": null, "ports": ["Key West", "Grand Bahama"], "dates": ["2026-10-15", "2026-10-23", "2026-11-23", "2027-01-11", "2027-03-01", "2027-03-29", "2027-04-19", "2027-05-10", "2027-05-17", "2027-05-31", "2027-06-14", "2027-07-12", "2027-07-26", "2027-08-16", "2027-09-02", "2027-09-13", "2027-10-04", "2027-10-11", "2027-11-04"], "id": "paradise-palm-beach-4-key-west-and-grand-bahama--kw-gb"},
   {"ship": "Paradise", "frm": "Palm Beach, FL", "nights": 4, "name": "Key West & Nassau", "note": "", "arrive": null, "ports": ["Key West", "Nassau"], "dates": ["2026-10-19"], "id": "paradise-palm-beach-4-key-west-and-nassau--kw-nas"},

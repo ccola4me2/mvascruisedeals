@@ -97,7 +97,7 @@ export function TodayCard({ g, today, sailingId }) {
   if (n < 0) return <OnBoardCard g={g} today={today} />;
   const next = g.ready.countdown.find((c) => c.iso && c.iso >= today && c.iso < g.dep);
   const head = n <= 0 ? "Sailing day" : n === 1 ? "Tomorrow you sail" : n + " days to sail";
-  const offer = n > 0 ? guideOffer(sailingId, g.dep) : null;
+  const offer = n > 0 ? guideOffer(sailingId, g.dep, g.ship) : null;
   return (
     <div className="gd-today gd-noprint">
       <div className="gd-today-card">
