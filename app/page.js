@@ -354,7 +354,7 @@ export default function HomePage() {
         <div className="container">
           <div className="section-head section-head--center">
             <p className="eyebrow">Why book with us</p>
-            <h2>One line, done right</h2>
+            <h2>Margaritaville at Sea, done right</h2>
           </div>
           <div className="feature-grid">
             <div className="feature">

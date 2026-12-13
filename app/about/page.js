@@ -15,7 +15,7 @@ export default function AboutPage() {
           <p className="eyebrow">Who I am</p>
           <h1>About Me</h1>
           <p className="page-lede">
-            I&apos;m a travel advisor with one focus: Margaritaville at
+            I&apos;m a travel advisor whose main focus is Margaritaville at
             Sea. Whether it&apos;s a couple&apos;s quick getaway or a 200-guest
             group, I get you the best available rate and handle the details.
           </p>
@@ -68,12 +68,14 @@ export default function AboutPage() {
 
       <section className="section">
         <div className="container prose">
-          <h2>Margaritaville at Sea is all I do</h2>
+          <h2>Margaritaville at Sea is my number one focus</h2>
           <p>
-            Because I book one cruise line, I know it inside out: all three
-            ships, every cabin category, the itineraries, and the sailings that
-            deliver the most island time for your money. When there&apos;s a fare
-            drop or a promotion worth grabbing, I spot it and pass it along.
+            Because Margaritaville at Sea is my top priority, I know it inside
+            out: all three ships, every cabin category, the itineraries, and the
+            sailings that deliver the most island time for your money. When
+            there&apos;s a fare drop or a promotion worth grabbing, I spot it and
+            pass it along. I am also happy to help with other cruise lines, so
+            just ask.
           </p>
 
           <h2>Individuals and groups</h2>
