@@ -141,6 +141,14 @@ export default function BookingReviewForm() {
           <input name="when" type="text" placeholder="e.g. March 14, 2027" />
         </label>
         <label className="qf-field">
+          <span>Guests</span>
+          <select name="party" defaultValue="2">
+            {[1, 2, 3, 4, 5, 6, 7, 8].map((n) => (
+              <option key={n} value={n}>{n}{n === 8 ? "+" : ""}</option>
+            ))}
+          </select>
+        </label>
+        <label className="qf-field">
           <span>Cabin type *</span>
           <select name="cabin" defaultValue="">
             <option value="">Choose one</option>
@@ -159,14 +167,6 @@ export default function BookingReviewForm() {
             <option value="">Choose one</option>
             {HOW.map((h) => (
               <option key={h} value={h}>{h}</option>
-            ))}
-          </select>
-        </label>
-        <label className="qf-field">
-          <span>Guests</span>
-          <select name="party" defaultValue="2">
-            {[1, 2, 3, 4, 5, 6, 7, 8].map((n) => (
-              <option key={n} value={n}>{n}{n === 8 ? "+" : ""}</option>
             ))}
           </select>
         </label>
