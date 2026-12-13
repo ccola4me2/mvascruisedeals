@@ -27,6 +27,7 @@ export default function Footer() {
           <Link href="/ships">Ships</Link>
           <Link href="/trends">Price Trends</Link>
           <Link href="/plan">Free Cruise Guide</Link>
+          <Link href="/booking-review">Booked Directly?</Link>
           <Link href="/group-rates">Group Rates</Link>
           <Link href="/blog">The MVAS Insider</Link>
           <Link href="/about">About Me</Link>

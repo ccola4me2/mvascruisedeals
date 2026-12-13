@@ -6997,3 +6997,52 @@ img {
 .dl-port-link--pick {
   font-weight: 800;
 }
+
+/* Booking review page */
+.br-steps {
+  list-style: none;
+  margin: 18px 0 28px;
+  padding: 0;
+  display: grid;
+  gap: 16px;
+}
+.br-steps li {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+.br-step-n {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: #fff;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.br-steps b {
+  display: block;
+  color: var(--navy);
+}
+.br-step-d {
+  display: block;
+  color: var(--slate);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-top: 2px;
+}
+.br-h2 {
+  margin-top: 8px;
+}
+.br-fine {
+  margin-top: 18px;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--slate);
+}
+.br-note {
+  margin: 4px 0 14px;
+}

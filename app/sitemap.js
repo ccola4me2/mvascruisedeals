@@ -21,6 +21,7 @@ export default function sitemap() {
     { path: "/about/", priority: 0.5 },
     { path: "/contact/", priority: 0.6 },
     { path: "/plan/", priority: 0.8 },
+    { path: "/booking-review/", priority: 0.7 },
     { path: "/blog/", priority: 0.7 },
     { path: "/trends/", priority: 0.8 },
     { path: "/this-week/", priority: 0.8 },
