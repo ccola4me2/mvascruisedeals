@@ -18,7 +18,13 @@ export default function DealsPage() {
       <section className="page-head">
         <div className="container">
           <div className="hero-banner hero-banner--center">
-            Up to $100 onboard credit on most sailings
+            <span className="hero-banner-amount">
+              <small>Up to</small>$100
+            </span>
+            <span className="hero-banner-text">
+              <strong>Onboard credit</strong>
+              <span>on most sailings</span>
+            </span>
           </div>
           <p className="eyebrow">Current sailings</p>
           <h1>Margaritaville at Sea Cruise Deals</h1>

@@ -41,7 +41,13 @@ export default function HomePage() {
         <HeroPalms />
         <div className="container hero-inner">
           <div className="hero-banner">
-            Up to $100 onboard credit on most sailings
+            <span className="hero-banner-amount">
+              <small>Up to</small>$100
+            </span>
+            <span className="hero-banner-text">
+              <strong>Onboard credit</strong>
+              <span>on most sailings</span>
+            </span>
           </div>
           <p className="eyebrow eyebrow--light">Margaritaville at Sea specialist</p>
           <h1 className="hero-title">
