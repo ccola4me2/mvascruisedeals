@@ -499,11 +499,10 @@ export function Page6({ g }) {
             </p>
           </div>
           <div className="gd-card gd-card--wide">
-            <h3>Booked directly with the cruise line?</h3>
             <p>
-              You may qualify for onboard credit. Text a photo of your confirmation to{" "}
-              <b>{BRENT.phone}</b> or email it to <b>{BRENT.email}</b>, and I will review it for
-              credit and current offers, at no cost. Details: <b>{BRENT.site}/booking-review</b>
+              <b>Booked directly with the cruise line?</b> You may qualify for onboard credit.
+              Text a photo of your confirmation to {BRENT.phone} and I will review it, at no
+              cost. {BRENT.site}/booking-review
             </p>
           </div>
         </div>
@@ -513,8 +512,8 @@ export function Page6({ g }) {
           </div>
         )}
         <p className="gd-small gd-small--center">
-          After you book, you also get the cruise line's Cruise Control portal to review
-          your itinerary and add packages. I handle anything that needs a phone call.
+          After you book, add packages in the cruise line's Cruise Control portal. I handle
+          anything that needs a call.
         </p>
         <p className="gd-fine">
           Ship and port details as published by Margaritaville at Sea; itineraries,
