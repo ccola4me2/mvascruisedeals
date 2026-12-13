@@ -69,7 +69,7 @@ export const destinations = [
       },
       {
         q: "Do I need a passport for a Key West cruise?",
-        a: "Key West is a domestic U.S. port, but most Margaritaville at Sea sailings pair it with the Bahamas or Mexico, so a passport is strongly recommended. We'll confirm the exact documents for your sailing.",
+        a: "Key West is a domestic U.S. port, but most Margaritaville at Sea sailings pair it with the Bahamas or Mexico, so a passport book is strongly recommended, though U.S. citizens may also use a valid passport card. We'll confirm the exact documents for your sailing.",
       },
     ],
   },
@@ -357,7 +357,7 @@ export const destinations = [
       },
       {
         q: "Do I need a passport for San Juan?",
-        a: "San Juan is in Puerto Rico, a U.S. territory, but these sailings also visit foreign ports, so a passport is recommended. We'll confirm the documents for your exact itinerary.",
+        a: "San Juan is in Puerto Rico, a U.S. territory, but these sailings also visit foreign ports, so a passport book is recommended, though U.S. citizens may also use a valid passport card. We'll confirm the documents for your exact itinerary.",
       },
     ],
   },

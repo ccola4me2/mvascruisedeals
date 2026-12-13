@@ -371,7 +371,7 @@ export function buildGuide(it, dateISO, today) {
         : "Bring your passport",
     t:
       "You'll visit " + joinList(foreign.length ? foreign : places) +
-      ". The cruise line strongly recommends a passport, valid for 6 months after your cruise ends.",
+      ". The cruise line strongly recommends a passport book, valid for 6 months after your cruise ends. A passport card is accepted too.",
   };
 
   // getting ready
@@ -432,7 +432,7 @@ export function buildGuide(it, dateISO, today) {
   ];
 
   const bring = [
-    "Passports or original documents for everyone, valid past " + longDate(addMonths(ret, 6), { year: true }) + ". No photocopies or phone photos.",
+    "Passport book, passport card or original documents for everyone, valid past " + longDate(addMonths(ret, 6), { year: true }) + ". No photocopies or phone photos.",
     "Your boarding pass, printed or digital. One per stateroom.",
     "A credit card for your onboard account.",
     "Luggage tags on every bag.",
@@ -443,7 +443,7 @@ export function buildGuide(it, dateISO, today) {
   ];
 
   const tips = [
-    { h: "Bring your passport", t: "It is the cruise line's top recommendation. The name must match your reservation." },
+    { h: "Bring your passport", t: "A passport card is accepted, but the book is the cruise line's top pick: a card cannot be used to fly home from a foreign port. The name must match your reservation." },
     { h: "Pack a day-one carry-on", t: "Swimsuit, medications, documents and a change of clothes. Checked bags can take a while to reach your room." },
     { h: "Watch the all-aboard time", t: "Be back on the ship with room to spare in every port. The ship sails on schedule." },
     { h: "Protect the trip", t: "Read the travel insurance box above, and ask me about options before final payment." },

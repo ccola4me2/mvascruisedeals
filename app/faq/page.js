@@ -29,6 +29,10 @@ const faqs = [
     a: "Yes, that's a specialty. Groups typically start around 6 cabins (12 guests) and unlock group pricing, perks, and flexible deposits. We hold the cabin block, manage every guest's booking and payments, and handle the details to sail day. See our Group Rates page.",
   },
   {
+    q: "Do I need a passport, and can I use a passport card?",
+    a: "A passport book is strongly recommended, and it is required for some guests. For U.S. citizens, Margaritaville at Sea also accepts a valid passport card or an official certified birth certificate (guests 16 and older also need a government photo ID with a birth certificate). The card has limits: it cannot be used for international flights, so it will not help if you ever have to fly home from a foreign port, and ports can change their entry rules at any time. We'll confirm the exact documents for your itinerary before you book.",
+  },
+  {
     q: "How do deposits and payments work?",
     a: "Most sailings book with a deposit and a final payment due closer to sailing; some promotions offer reduced deposits. For groups, guests can book and pay their own way against the held block. We'll lay out the exact schedule for your sailing before you commit.",
   },

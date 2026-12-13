@@ -123,7 +123,7 @@ function buildFaqs(deal) {
   faqs.push(
     {
       q: "Do I need a passport?",
-      a: "A passport is strongly recommended for any cruise that visits another country. I will confirm exactly which documents your sailing requires before you book.",
+      a: "A passport book is strongly recommended for any cruise that visits another country. For U.S. citizens, Margaritaville at Sea also accepts a valid passport card or a certified birth certificate with a government photo ID. A card cannot be used for international flights, so the book is the safer choice. I will confirm exactly which documents your sailing requires before you book.",
     },
     {
       q: "How do deposits and final payment work?",
