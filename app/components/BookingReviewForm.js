@@ -9,6 +9,7 @@ import { track } from "../lib/track";
 // and what the guest tells us about where they booked rides in the notes.
 
 const SHIPS = ["Paradise", "Islander", "Beachcomber", "Not sure"];
+const CABINS = ["Interior", "Ocean View", "Balcony", "Suite", "Not sure yet"];
 const HOW = [
   "Directly with the cruise line",
   "GovX",
@@ -32,10 +33,22 @@ export default function BookingReviewForm() {
       setStatus("error");
       return;
     }
+    if (!f.cabin) {
+      setErrMsg("Please choose your cabin type, or choose Not sure yet.");
+      setStatus("error");
+      return;
+    }
+    if (!String(f.total || "").trim()) {
+      setErrMsg("Please enter the total price you paid, including taxes and fees.");
+      setStatus("error");
+      return;
+    }
     setFirstName((f.name || "").trim().split(" ")[0] || "");
     const notes = [
       "Booking review request for onboard credit.",
       "Where booked: " + f.how + ".",
+      "Cabin type: " + f.cabin + ".",
+      "Total paid, taxes and fees included: " + String(f.total).trim() + ".",
       f.reservation ? "Reservation number: " + String(f.reservation).trim() + "." : "",
       f.notes ? String(f.notes).trim() : "",
     ]
@@ -49,7 +62,7 @@ export default function BookingReviewForm() {
       cruise: "Booking review (onboard credit)",
       ship: f.ship === "Not sure" ? "" : f.ship,
       when: f.when,
-      cabin: "Not sure yet",
+      cabin: f.cabin,
       party: f.party,
       notes,
       company_website: f.company_website,
@@ -128,19 +141,32 @@ export default function BookingReviewForm() {
           <input name="when" type="text" placeholder="e.g. March 14, 2027" />
         </label>
         <label className="qf-field">
+          <span>Guests</span>
+          <select name="party" defaultValue="2">
+            {[1, 2, 3, 4, 5, 6, 7, 8].map((n) => (
+              <option key={n} value={n}>{n}{n === 8 ? "+" : ""}</option>
+            ))}
+          </select>
+        </label>
+        <label className="qf-field">
+          <span>Cabin type *</span>
+          <select name="cabin" defaultValue="">
+            <option value="">Choose one</option>
+            {CABINS.map((c) => (
+              <option key={c} value={c}>{c}</option>
+            ))}
+          </select>
+        </label>
+        <label className="qf-field">
+          <span>Total price paid *</span>
+          <input name="total" type="text" inputMode="decimal" maxLength={40} placeholder="e.g. $1,284.00" />
+        </label>
+        <label className="qf-field">
           <span>Where did you book? *</span>
           <select name="how" value={how} onChange={(e) => setHow(e.target.value)} required>
             <option value="">Choose one</option>
             {HOW.map((h) => (
               <option key={h} value={h}>{h}</option>
-            ))}
-          </select>
-        </label>
-        <label className="qf-field">
-          <span>Guests</span>
-          <select name="party" defaultValue="2">
-            {[1, 2, 3, 4, 5, 6, 7, 8].map((n) => (
-              <option key={n} value={n}>{n}{n === 8 ? "+" : ""}</option>
             ))}
           </select>
         </label>
@@ -153,6 +179,9 @@ export default function BookingReviewForm() {
         </p>
       )}
 
+      <p className="qf-note br-note">
+        For the total, use the full amount on your confirmation for all guests, including taxes, fees and port charges.
+      </p>
       <label className="qf-field qf-field--full">
         <span>Reservation number (optional)</span>
         <input name="reservation" type="text" maxLength={40} autoComplete="off" />

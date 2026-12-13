@@ -17,7 +17,7 @@ export const metadata = {
 };
 
 const STEPS = [
-  ["Send me your confirmation", "Text a photo or email a copy. You can cover your card details. I only need the ship, sailing date, cabin category and reservation number."],
+  ["Send me your confirmation", "Text a photo or email a copy. You can cover your card details. I only need the ship, sailing date, cabin type, total price paid and reservation number."],
   ["I review it", "I check it for onboard credit and any current offers that apply to your sailing."],
   ["I call or text you", "I tell you what I found, in plain language, and answer your questions."],
   ["You decide", "There is no cost and no obligation. Nothing happens without your say-so."],
