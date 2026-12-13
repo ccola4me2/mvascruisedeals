@@ -498,6 +498,14 @@ export function Page6({ g }) {
               )}
             </p>
           </div>
+          <div className="gd-card gd-card--wide">
+            <h3>Booked directly with the cruise line?</h3>
+            <p>
+              You may qualify for onboard credit. Text a photo of your confirmation to{" "}
+              <b>{BRENT.phone}</b> or email it to <b>{BRENT.email}</b>, and I will review it for
+              credit and current offers, at no cost. Details: <b>{BRENT.site}/booking-review</b>
+            </p>
+          </div>
         </div>
         {g.zbbHint && (
           <div className="gd-tip gd-tip--wide">
@@ -513,7 +521,7 @@ export function Page6({ g }) {
           pricing and policies are subject to change. Prepared for the {g.depLong}{" "}
           sailing and built on {g.built}. Ports and sailing dates last confirmed with
           the cruise line on {g.datesChecked}. Independent travel advisor, not affiliated with or endorsed by
-          Margaritaville at Sea. {BRENT.cred}. GOVX program or Casino rates do not qualify
+          Margaritaville at Sea. {BRENT.cred}. GovX and Casino rates do not qualify
           for advertised deals or onboard credit.
         </p>
       </div>
