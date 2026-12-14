@@ -2692,3 +2692,5 @@ Date Detected,Ship,Itinerary,Sailing Date,Room Type,Change Type,Old Price,New Pr
 2026-12-12,Paradise,4-Night Bahamas Duo,01/04/27,Interior,DROP,229,199,-30,-13
 2026-12-13,Beachcomber,7-Night Eastern Caribbean,01/16/27,Suite,DROP,3999,2879,-1120,-28
 2026-12-13,Beachcomber,5-Night Bahamas & Eastern Caribbean,03/06/27,Ocean View,DROP,359,349,-10,-3
+2026-12-14,Paradise,4-Night Bahamas Duo,01/04/27,Interior,INCREASE,199,229,30,15
+2026-12-14,Beachcomber,5-Night Bahamas & Eastern Caribbean,03/06/27,Ocean View,INCREASE,349,359,10,3
