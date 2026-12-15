@@ -334,6 +334,15 @@ async function handlePlan(request, env) {
   const name = clean(body.name, 120);
   const email = clean(body.email, 160).toLowerCase();
   const alerts = body.alerts === true;
+  // Where the guest is with this cruise. A missing or unknown value is filed as "not stated",
+  // never guessed (an older cached page may not send it).
+  const STAGE_LABELS = {
+    planning: "Still planning (not booked yet)",
+    soon: "Ready to book soon (wants a quote)",
+    booked: "Already booked",
+  };
+  const stage = Object.prototype.hasOwnProperty.call(STAGE_LABELS, body.stage) ? body.stage : "";
+  const stageLabel = stage ? STAGE_LABELS[stage] : "Not stated";
   const missing = [];
   if (!name || name.split(/\s+/).length < 2) missing.push("your first and last name");
   if (!email || !isEmail(email)) missing.push("a valid email");
@@ -388,6 +397,7 @@ async function handlePlan(request, env) {
       const lastName = parts.slice(1).join(" ");
       const notes = [
         "Cruise guide request: " + g.fullTitle + " aboard Margaritaville at Sea " + g.ship + " from " + g.hp.city,
+        "Booking status: " + stageLabel,
         "Sailing date: " + g.depLong,
         "Wants email updates for this cruise: " + (alerts ? "yes" : "no"),
         "Guide: " + url,
@@ -427,7 +437,7 @@ async function handlePlan(request, env) {
         ship: g.ship,
         when: g.depLong.replace(/^\w+, /, ""),
       }).toString();
-    const mail = buildPlanEmail({ name, g, url, alerts, quoteUrl });
+    const mail = buildPlanEmail({ name, g, url, alerts, quoteUrl, stage });
     emailed = await sendResend(env, {
       from: env.QUOTE_FROM || "MVAS Cruise Deals <noreply@cttagents.com>",
       to: [email],
@@ -441,7 +451,7 @@ async function handlePlan(request, env) {
   // 3. Tell Brent, only when CTT did not file the lead.
   let notified = false;
   if (!filed && !dupe) {
-    const note = buildPlanNotice({ name, email, g, url, alerts, filed });
+    const note = buildPlanNotice({ name, email, g, url, alerts, filed, stageLabel });
     notified = await sendResend(env, {
       from: env.QUOTE_FROM || "MVAS Cruise Deals <noreply@cttagents.com>",
       to: [env.QUOTE_NOTIFY_TO || "brentb@cruisestoursandtravel.com"],

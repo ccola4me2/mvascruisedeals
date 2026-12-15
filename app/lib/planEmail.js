@@ -20,7 +20,8 @@ const INK = "#1d2a33";
 const firstName = (name) => String(name).trim().split(/\s+/)[0] || "there";
 
 // The message a guest gets when they build a guide.
-export function buildPlanEmail({ name, g, url, alerts, quoteUrl }) {
+export function buildPlanEmail({ name, g, url, alerts, quoteUrl, stage }) {
+  const booked = stage === "booked";
   const first = firstName(name);
   const subject = "Your " + g.fullTitle + " guide, " + g.depLong.replace(/^\w+, /, "");
   const intro =
@@ -59,7 +60,10 @@ export function buildPlanEmail({ name, g, url, alerts, quoteUrl }) {
     "",
     "Inside: " + inside.join("; ") + ".",
     "",
-    "Ready to hold a cabin? I'll check availability and send your quote, with no booking fees. Reply to this email or call or text me at " + BRENT.phone + "." + (quoteUrl ? " Or request your quote here: " + quoteUrl : ""),
+    (booked
+      ? "Questions about your cruise? I am here to help you get the most out of it and make it the best one yet. Reply to this email or call or text me at " + BRENT.phone + "."
+      : "Questions about your trip? I am here to help make this the best vacation possible. I will review your dates, check availability, and help make sure you are getting the best value, with no booking fees. Reply to this email or call or text me at " + BRENT.phone + ".") +
+      (quoteUrl ? " Or request a time to talk here: " + quoteUrl : ""),
     "",
     BRENT.name,
     "Cruises Tours and Travel, LLC, " + BRENT.cred + ". Independent and not affiliated with Margaritaville at Sea.",
@@ -111,8 +115,10 @@ ${g.ports
 ${inside.map((t) => `<div style="padding:2px 0;">&#10003;&nbsp; ${esc(t)}</div>`).join("")}
 </td></tr>
 <tr><td style="padding:20px 32px 28px;font-size:15px;line-height:1.6;">
-<p style="margin:0 0 14px;"><b>Ready to hold a cabin?</b> I'll check availability and send your quote, with no booking fees. Reply to this email or call or text me at <a href="tel:+15617779911" style="color:${NAVY};font-weight:700;">${esc(BRENT.phone)}</a>.</p>
-${quoteUrl ? `<table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 16px;"><tr><td style="background:${GOLD};border-radius:999px;"><a href="${esc(quoteUrl)}" style="display:inline-block;padding:13px 28px;color:${NAVY};font-weight:700;font-size:15px;text-decoration:none;">Get my free quote</a></td></tr></table>` : ""}
+<p style="margin:0 0 14px;">${booked
+  ? `<b>Questions about your cruise?</b> I am here to help you get the most out of it and make it the best one yet.`
+  : `<b>Questions about your trip?</b> I am here to help make this the best vacation possible. I will review your dates, check availability, and help make sure you are getting the best value, with no booking fees.`} Reply to this email or call or text me at <a href="tel:+15617779911" style="color:${NAVY};font-weight:700;">${esc(BRENT.phone)}</a>.</p>
+${quoteUrl ? `<table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 16px;"><tr><td style="background:${GOLD};border-radius:999px;"><a href="${esc(quoteUrl)}" style="display:inline-block;padding:13px 28px;color:${NAVY};font-weight:700;font-size:15px;text-decoration:none;">Request a time to talk</a></td></tr></table>` : ""}
 <p style="margin:0;"><b>${esc(BRENT.name)}</b><br><span style="font-size:13px;color:#4a5a66;">Cruises Tours and Travel, LLC &middot; ${esc(BRENT.cred)}<br>Independent and not affiliated with Margaritaville at Sea.</span></p>
 </td></tr>
 <tr><td style="border-top:1px solid #e5ded1;padding:16px 32px;font-size:12px;line-height:1.5;color:#5a6a76;">
@@ -128,12 +134,13 @@ You asked for this guide at ${esc(BRENT.site)}. This is a one-time message.${ale
 
 // The heads-up that goes to Brent when the lead could not be filed in the CTT
 // portal, so a request is never lost.
-export function buildPlanNotice({ name, email, g, url, alerts, filed }) {
+export function buildPlanNotice({ name, email, g, url, alerts, filed, stageLabel }) {
   const subject = "New cruise guide request: " + name + " (" + g.fullTitle + ")";
   const lines = [
     "Name: " + name,
     "Email: " + email,
     "Cruise: " + g.fullTitle + " aboard Margaritaville at Sea " + g.ship + " from " + g.hp.city,
+    "Booking status: " + (stageLabel || "Not stated"),
     "Sailing date: " + g.depLong,
     "Wants email updates for this cruise: " + (alerts ? "yes" : "no"),
     "Guide: " + url,

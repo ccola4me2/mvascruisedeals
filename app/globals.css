@@ -7046,3 +7046,33 @@ img {
 .br-note {
   margin: 4px 0 14px;
 }
+
+/* Guide builder: the "where are you with this cruise" question and the thank-you talk block. */
+.pl-stages {
+  margin: 8px 0 16px;
+}
+.pl-talk {
+  margin: 22px auto 0;
+  padding: 18px 0 0;
+  max-width: 52ch;
+  border-top: 1px solid var(--line);
+}
+.pl-talk h4 {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+  color: var(--navy);
+}
+.pl-talk p {
+  max-width: none;
+}
+.pl-talk .pl-done-btns {
+  margin: 14px 0 0;
+}
+.pl-talk-sig {
+  margin: 14px 0 0;
+  font-size: 0.82rem;
+  color: var(--slate);
+}
+.pl-done .pl-done-share {
+  margin-top: 18px;
+}

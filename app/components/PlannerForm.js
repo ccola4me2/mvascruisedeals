@@ -20,6 +20,12 @@ const FILLER = ["guide", "cruise", "sailing", "the", "a", "on", "for", "my", "me
 
 // Pick a cruise, pick a date, drop in an email: the guide is built from the
 // same data as the sailings pages and emailed through /api/plan.
+const STAGES = [
+  ["planning", "Still planning"],
+  ["soon", "Ready to book soon"],
+  ["booked", "Already booked"],
+];
+
 export default function PlannerForm() {
   const [records, setRecords] = useState(null);
   const [q, setQ] = useState("");
@@ -34,6 +40,8 @@ export default function PlannerForm() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [alerts, setAlerts] = useState(false);
+  // Where the guest is with this cruise. No default: nobody is filed as planning or booked by a guess.
+  const [stage, setStage] = useState("");
   const [status, setStatus] = useState("idle"); // idle | sending | done | error
   const [err, setErr] = useState("");
   const [result, setResult] = useState(null);
@@ -161,6 +169,12 @@ export default function PlannerForm() {
       setStatus("error");
       return;
     }
+    if (!stage) {
+      track("planner_error", { message: "stage" });
+      setErr("Please choose where you are with this cruise, so I know how best to help.");
+      setStatus("error");
+      return;
+    }
     const form = e.currentTarget;
     const hp2 = form.elements.company_website ? form.elements.company_website.value : "";
     setStatus("sending");
@@ -175,6 +189,7 @@ export default function PlannerForm() {
           sailing: rec.id,
           date,
           alerts,
+          stage,
           company_website: hp2,
         }),
       });
@@ -185,6 +200,7 @@ export default function PlannerForm() {
           method: "guide_builder",
           form_location: "/plan/",
           sailing: rec.id,
+          stage,
         });
         setStatus("done");
       } else {
@@ -422,6 +438,23 @@ export default function PlannerForm() {
           <h2 className="pl-step-h">
             <span>3</span> Where should I send it?
           </h2>
+          <p className="pl-lab" id="pl-stage-lab">
+            Where are you with this cruise? *
+          </p>
+          <div className="pl-chips pl-stages" role="radiogroup" aria-labelledby="pl-stage-lab">
+            {STAGES.map(([v, label]) => (
+              <button
+                key={v}
+                type="button"
+                role="radio"
+                aria-checked={stage === v}
+                className={"pl-chip" + (stage === v ? " is-on" : "")}
+                onClick={() => setStage(v)}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
           <div className="qf-grid">
             <label className="qf-field">
               <span>First and last name *</span>
@@ -490,17 +523,31 @@ export default function PlannerForm() {
             <a className="btn btn-primary btn-lg" href={guideHref}>
               Open my guide
             </a>
-            <Link
-              className="btn btn-gold btn-lg"
-              href={quoteHref({
-                ship: rec.ship,
-                cruise: rec.nights + "-Night " + rec.name,
-                when: longDate(date, { year: true }),
-              })}
-            >
-              Hold my cabin
-            </Link>
           </p>
+          <div className="pl-talk">
+            <h4>{stage === "booked" ? "I am here to help" : "Let's talk about your trip"}</h4>
+            <p>
+              {stage === "booked"
+                ? "Congratulations on your cruise. If you have any questions, I am happy to answer them and help you get the most out of your trip, so this one is the best one yet."
+                : "I am here to help make this the best vacation possible. Send me your questions and your dates, and I will review your sailing, check availability, and help make sure you are getting the best value. No fees and no obligation."}
+            </p>
+            <p className="pl-done-btns">
+              <Link
+                className="btn btn-gold btn-lg"
+                href={quoteHref({
+                  ship: rec.ship,
+                  cruise: rec.nights + "-Night " + rec.name,
+                  when: longDate(date, { year: true }),
+                })}
+              >
+                {stage === "booked" ? "Ask me a question" : "Request a time to talk"}
+              </Link>
+              <a className="btn btn-outline btn-lg" href="tel:+15617779911">
+                Call or text (561) 777-9911
+              </a>
+            </p>
+            <p className="pl-talk-sig">Brent Beasley, Cruises Tours and Travel</p>
+          </div>
           <p className="pl-done-share">
             Cruising with family or friends?{" "}
             <ShareGuide
@@ -509,10 +556,6 @@ export default function PlannerForm() {
               className="pl-share-btn"
               label="Send them this guide"
             />
-          </p>
-          <p className="pl-done-next">
-            No booking fees, and I'll check availability for you. Or call or text{" "}
-            <a href="tel:+15617779911">(561) 777-9911</a>.
           </p>
         </div>
       )}
