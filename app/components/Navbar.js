@@ -35,7 +35,6 @@ const NAV = [
     ],
   },
   { href: "/group-rates", label: "Group Rates" },
-  { href: "/booking-review", label: "Booked Directly?" },
   { href: "/plan", label: "Free Guide" },
   {
     label: "About",
