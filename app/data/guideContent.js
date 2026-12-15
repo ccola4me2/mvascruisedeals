@@ -246,7 +246,7 @@ export const PORTS = {
     bullets: [
       ["Stay at the port", "for pools, beach and shops right by the ship."],
       ["27 Waterfalls of Damajagua,", "hike, climb and jump through jungle falls."],
-      ["Puerto Plata", "for a longer trip to the city and its cable car."],
+      ["Puerto Plata", "for a longer trip into the city."],
       ["Local flavors", "rum, cocoa and Dominican coffee."],
     ],
     tip: "staying at the port makes an easy, low-stress day. Book longer excursions with a guaranteed return to the ship.",
@@ -257,12 +257,12 @@ export const PORTS = {
     blurb: "Mountain views and amber-coast beaches.",
     mood: "Mountains and beach day",
     bullets: [
-      ["The cable car", "up Pico Isabel de Torres for a mountaintop garden and coast views."],
+      ["Pico Isabel de Torres", "the mountain above the city. Its cable car is closed, so check tours."],
       ["27 Waterfalls of Damajagua,", "a jungle adventure."],
       ["Amber coast beaches", "like Playa Dorada."],
       ["Local rum and cocoa", "for a taste of the Dominican Republic."],
     ],
-    tip: "the cable car is popular, so go early or book a tour that includes it.",
+    tip: "the cable car is closed and not expected back until 2028, so ask what your tour includes.",
   },
   "San Juan": {
     name: "San Juan, Puerto Rico",

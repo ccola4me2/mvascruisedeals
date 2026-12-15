@@ -303,11 +303,11 @@ export const destinations = [
     name: "Puerto Plata, Dominican Republic",
     region: "Eastern & Southern Caribbean",
     intro:
-      "Amber-coast beaches, cable-car mountain views, and DR warmth. Puerto Plata anchors many of the new Beachcomber Eastern and Southern Caribbean sailings from Miami.",
+      "Amber-coast beaches, jungle waterfalls, and DR warmth. Puerto Plata anchors many of the new Beachcomber Eastern and Southern Caribbean sailings from Miami.",
     highlights: [
       {
-        title: "Cable car up Mount Isabel de Torres",
-        text: "Ride the Caribbean's only aerial tramway to a mountaintop garden and sweeping coastal views.",
+        title: "Pico Isabel de Torres",
+        text: "The mountain above Puerto Plata. Its cable car has been closed since June 2024 and is not expected to reopen until 2028, so ask what any tour includes before you book.",
       },
       {
         title: "Amber Cove and Playa Dorada",
