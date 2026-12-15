@@ -416,6 +416,8 @@ async function handlePlan(request, env) {
             sailing_date: g.depLong,
             guide_link: url,
             notes,
+            // Read by the CTT portal itself: it places the card on the lead board and tags it.
+            booking_status: stage,
             company_website: "",
           }),
         }
