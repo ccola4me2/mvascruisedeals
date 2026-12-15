@@ -70,7 +70,7 @@ export default function BookingReviewPage() {
               </li>
               <li>
                 <span className="contact-label">Email</span>
-                <a href="mailto:brentb@cruisestoursandtravel.com?subject=Booking%20review&body=Ship%3A%0ASailing%20date%3A%0AReservation%20number%3A%0A(Please%20attach%20your%20confirmation.)">
+                <a href="mailto:brentb@cruisestoursandtravel.com?subject=Booking%20review&body=Hello%20Brent%2C%0A%0AMy%20booking%20confirmation%20is%20attached%20for%20a%20free%20onboard%20credit%20review.%0A%0AThank%20you!">
                   brentb@cruisestoursandtravel.com
                 </a>
               </li>
