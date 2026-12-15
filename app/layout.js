@@ -1,4 +1,4 @@
-import { Fraunces, Plus_Jakarta_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import StickyCTA from "./components/StickyCTA";
@@ -9,19 +9,23 @@ import CookieConsent from "./components/CookieConsent";
 import { SaleBar } from "./components/FlashSale";
 import "./globals.css";
 
-const display = Fraunces({
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-  style: ["normal", "italic"],
+// Fonts are self-hosted (latin subset, variable files) so the build never depends on
+// fonts.googleapis.com, whose download failed in the Cloudflare build on 2026-12-15.
+const display = localFont({
+  src: [
+    { path: "./fonts/fraunces-latin-normal.woff2", weight: "500 700", style: "normal" },
+    { path: "./fonts/fraunces-latin-italic.woff2", weight: "500 700", style: "italic" },
+  ],
   variable: "--font-display",
   display: "swap",
+  adjustFontFallback: "Times New Roman",
 });
 
-const body = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
+const body = localFont({
+  src: [{ path: "./fonts/plus-jakarta-sans-latin.woff2", weight: "400 800", style: "normal" }],
   variable: "--font-body",
   display: "swap",
+  adjustFontFallback: "Arial",
 });
 
 export const metadata = {
