@@ -2694,3 +2694,46 @@ Date Detected,Ship,Itinerary,Sailing Date,Room Type,Change Type,Old Price,New Pr
 2026-12-13,Beachcomber,5-Night Bahamas & Eastern Caribbean,03/06/27,Ocean View,DROP,359,349,-10,-3
 2026-12-14,Paradise,4-Night Bahamas Duo,01/04/27,Interior,INCREASE,199,229,30,15
 2026-12-14,Beachcomber,5-Night Bahamas & Eastern Caribbean,03/06/27,Ocean View,INCREASE,349,359,10,3
+2026-12-15,Paradise,4-Night Bahamas Duo,02/01/27,Ocean View,DROP,219,209,-10,-5
+2026-12-15,Paradise,4-Night Bahamas Duo,02/08/27,Suite,DROP,849,799,-50,-6
+2026-12-15,Paradise,4-Night Bahamas Duo,02/22/27,Ocean View,DROP,249,239,-10,-4
+2026-12-15,Paradise,4-Night Bahamas Duo,02/22/27,Suite,DROP,999,899,-100,-10
+2026-12-15,Islander,5-Night Mexico Duo,01/16/27,Balcony,DROP,479,449,-30,-6
+2026-12-15,Paradise,4-Night Key West & Grand Bahama,01/11/27,Ocean View,DROP,269,229,-40,-15
+2026-12-15,Paradise,3-Night Nassau Escape,01/01/27,Ocean View,DROP,249,239,-10,-4
+2026-12-15,Paradise,3-Night Nassau Escape,01/01/27,Suite,DROP,1299,1199,-100,-8
+2026-12-15,Paradise,3-Night Grand Bahama Escape,01/08/27,Ocean View,DROP,169,159,-10,-6
+2026-12-15,Paradise,3-Night Grand Bahama Escape,01/22/27,Ocean View,DROP,209,199,-10,-5
+2026-12-15,Paradise,3-Night Grand Bahama Escape,01/29/27,Ocean View,DROP,189,184,-5,-3
+2026-12-15,Paradise,3-Night Grand Bahama Escape,02/05/27,Ocean View,DROP,199,189,-10,-5
+2026-12-15,Paradise,2-Night Grand Bahama Getaway,02/12/27,Ocean View,DROP,199,189,-10,-5
+2026-12-15,Islander,5-Night Mexico Duo,12/28/26,Suite,DROP,6499,3499,-3000,-46
+2026-12-15,Islander,7-Night Belize & Mexico,01/02/27,Balcony,DROP,549,499,-50,-9
+2026-12-15,Paradise,4-Night Bahamas Duo 3-Ship Meet-Up ft. Zac Brown Band,01/25/27,Interior,DROP,629,599,-30,-5
+2026-12-15,Paradise,4-Night Bahamas Duo 3-Ship Meet-Up ft. Zac Brown Band,01/25/27,Ocean View,DROP,799,779,-20,-3
+2026-12-15,Islander,5-Night Bahamas Duo 3-Ship Meet-Up ft. Zac Brown Band,01/25/27,Interior,DROP,699,679,-20,-3
+2026-12-15,Islander,5-Night Bahamas Duo 3-Ship Meet-Up ft. Zac Brown Band,01/25/27,Ocean View,DROP,899,849,-50,-6
+2026-12-15,Islander,5-Night Bahamas Duo 3-Ship Meet-Up ft. Zac Brown Band,01/25/27,Balcony,DROP,999,949,-50,-5
+2026-12-15,Beachcomber,"7-Night Grand Cayman, Jamaica & Bahamas 3-Ship Meet-Up ft. Zac Brown Band",01/23/27,Interior,DROP,1199,999,-200,-17
+2026-12-15,Beachcomber,"7-Night Grand Cayman, Jamaica & Bahamas 3-Ship Meet-Up ft. Zac Brown Band",01/23/27,Ocean View,DROP,1499,1399,-100,-7
+2026-12-15,Beachcomber,"7-Night Grand Cayman, Jamaica & Bahamas 3-Ship Meet-Up ft. Zac Brown Band",01/23/27,Balcony,DROP,2950,2949,-1,0
+2026-12-15,Paradise,4-Night Bahamas Duo,03/15/27,Interior,DROP,399,329,-70,-18
+2026-12-15,Paradise,4-Night Bahamas Duo,03/15/27,Ocean View,DROP,439,369,-70,-16
+2026-12-15,Paradise,4-Night Bahamas Duo,03/22/27,Interior,DROP,349,329,-20,-6
+2026-12-15,Islander,5-Night Mexico Duo,03/27/27,Ocean View,INCREASE,449,479,30,7
+2026-12-15,Islander,5-Night Mexico Duo,03/27/27,Balcony,DROP,529,479,-50,-9
+2026-12-15,Islander,5-Night Mexico Duo,04/10/27,Ocean View,DROP,429,349,-80,-19
+2026-12-15,Paradise,3-Night Grand Bahama Escape,03/12/27,Interior,DROP,269,229,-40,-15
+2026-12-15,Paradise,3-Night Grand Bahama Escape,03/12/27,Ocean View,DROP,289,249,-40,-14
+2026-12-15,Paradise,3-Night Grand Bahama Escape,03/19/27,Interior,INCREASE,209,219,10,5
+2026-12-15,Paradise,3-Night Grand Bahama Escape,04/09/27,Ocean View,DROP,219,209,-10,-5
+2026-12-15,Paradise,3-Night Grand Bahama Escape,04/16/27,Interior,DROP,209,199,-10,-5
+2026-12-15,Paradise,3-Night Grand Bahama Escape,04/16/27,Ocean View,DROP,219,199,-20,-9
+2026-12-15,Paradise,2-Night Grand Bahama Getaway,03/05/27,Ocean View,DROP,219,209,-10,-5
+2026-12-15,Paradise,2-Night Grand Bahama Getaway,04/30/27,Ocean View,DROP,199,189,-10,-5
+2026-12-15,Paradise,5-Night Dominican Republic & Bahamas,03/07/27,Interior,DROP,399,329,-70,-18
+2026-12-15,Paradise,5-Night Dominican Republic & Bahamas,03/07/27,Ocean View,DROP,399,339,-60,-15
+2026-12-15,Paradise,4-Night Key West & Bimini,04/12/27,Interior,DROP,339,329,-10,-3
+2026-12-15,Beachcomber,7-Night Eastern Caribbean,04/24/27,Interior,INCREASE,499,509,10,2
+2026-12-15,Beachcomber,7-Night Eastern Caribbean,04/24/27,Ocean View,INCREASE,649,659,10,2
+2026-12-15,Beachcomber,7-Night Eastern Caribbean,04/24/27,Balcony,DROP,1199,1179,-20,-2
