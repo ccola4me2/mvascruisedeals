@@ -2774,3 +2774,52 @@ Date Detected,Ship,Itinerary,Sailing Date,Room Type,Change Type,Old Price,New Pr
 2026-12-16,Beachcomber,6-Night Key West & Western Caribbean,01/30/27,Interior,INCREASE,379,389,10,3
 2026-12-16,Beachcomber,4-Night Bahamas Duo,03/11/27,Suite,INCREASE,1299,1329,30,2
 2026-12-16,Beachcomber,7-Night Eastern Caribbean,04/24/27,Interior,INCREASE,509,519,10,2
+2026-12-17,Beachcomber,"7-Night Grand Cayman, Jamaica & Bahamas 3-Ship Meet-Up ft. Zac Brown Band",01/23/27,Balcony,DROP,2949,2299,-650,-22
+2026-12-17,Beachcomber,7-Night Eastern Caribbean,01/09/27,Balcony,DROP,2399,1999,-400,-17
+2026-12-17,Islander,8-Night Mardi Gras Overnight & Mexico,02/07/27,Suite,DROP,3799,3499,-300,-8
+2026-12-17,Paradise,4-Night Bahamas Duo,02/08/27,Suite,DROP,799,699,-100,-13
+2026-12-17,Paradise,3-Night Grand Bahama Escape,02/05/27,Suite,DROP,699,599,-100,-14
+2026-12-17,Paradise,2-Night Grand Bahama Getaway,02/12/27,Suite,DROP,1099,999,-100,-9
+2026-12-17,Beachcomber,7-Night Eastern Caribbean,02/27/27,Balcony,DROP,1299,1199,-100,-8
+2026-12-17,Islander,8-Night Jamaica & Western Caribbean,01/30/27,Balcony,DROP,899,799,-100,-11
+2026-12-17,Beachcomber,"7-Night Grand Cayman, Jamaica & Bahamas 3-Ship Meet-Up ft. Zac Brown Band",01/23/27,Ocean View,DROP,1399,1299,-100,-7
+2026-12-17,Islander,8-Night Mardi Gras Overnight & Mexico,02/07/27,Ocean View,DROP,1499,1399,-100,-7
+2026-12-17,Beachcomber,7-Night Eastern Caribbean,04/03/27,Balcony,DROP,1299,1199,-100,-8
+2026-12-17,Beachcomber,"7-Night Key West, Bahamas & Western Caribbean",03/27/27,Balcony,DROP,1299,1199,-100,-8
+2026-12-17,Paradise,4-Night Bahamas Duo,02/01/27,Suite,DROP,699,649,-50,-7
+2026-12-17,Islander,5-Night Mexico Duo,01/16/27,Ocean View,DROP,449,399,-50,-11
+2026-12-17,Islander,5-Night Mexico Duo,01/16/27,Balcony,DROP,449,399,-50,-11
+2026-12-17,Paradise,5-Night Dominican Republic & Bahamas,02/14/27,Interior,DROP,299,249,-50,-17
+2026-12-17,Islander,7-Night Belize & Mexico,01/02/27,Balcony,DROP,499,449,-50,-10
+2026-12-17,Beachcomber,7-Night Eastern Caribbean,02/27/27,Interior,DROP,549,499,-50,-9
+2026-12-17,Islander,5-Night Bahamas Duo 3-Ship Meet-Up ft. Zac Brown Band,01/25/27,Ocean View,DROP,849,799,-50,-6
+2026-12-17,Beachcomber,"7-Night Grand Cayman, Jamaica & Bahamas 3-Ship Meet-Up ft. Zac Brown Band",01/23/27,Interior,DROP,999,949,-50,-5
+2026-12-17,Islander,8-Night Mardi Gras Overnight & Mexico,02/07/27,Balcony,DROP,1599,1549,-50,-3
+2026-12-17,Paradise,4-Night Bahamas Duo,01/04/27,Interior,DROP,239,199,-40,-17
+2026-12-17,Paradise,5-Night Dominican Republic & Bahamas,02/14/27,Ocean View,DROP,329,299,-30,-9
+2026-12-17,Beachcomber,4-Night Key West & Bahamas,02/09/27,Interior,DROP,329,299,-30,-9
+2026-12-17,Islander,7-Night Jamaica & Western Caribbean,01/09/27,Ocean View,DROP,629,599,-30,-5
+2026-12-17,Paradise,3-Night Grand Bahama Escape,02/05/27,Interior,DROP,179,159,-20,-11
+2026-12-17,Paradise,3-Night Grand Bahama Escape,02/05/27,Ocean View,DROP,189,169,-20,-11
+2026-12-17,Paradise,2-Night Grand Bahama Getaway,02/12/27,Interior,DROP,189,169,-20,-11
+2026-12-17,Paradise,2-Night Grand Bahama Getaway,02/12/27,Ocean View,DROP,189,169,-20,-11
+2026-12-17,Beachcomber,4-Night Key West & Bahamas,02/09/27,Ocean View,DROP,369,349,-20,-5
+2026-12-17,Beachcomber,4-Night Key West & Bahamas,02/09/27,Balcony,DROP,799,779,-20,-3
+2026-12-17,Beachcomber,7-Night Eastern Caribbean,02/27/27,Ocean View,DROP,669,649,-20,-3
+2026-12-17,Islander,8-Night Mardi Gras Overnight & Mexico,02/07/27,Interior,DROP,999,979,-20,-2
+2026-12-17,Islander,5-Night Mexico Duo,04/24/27,Balcony,DROP,469,449,-20,-4
+2026-12-17,Beachcomber,4-Night Bahamas Duo,03/11/27,Balcony,DROP,499,479,-20,-4
+2026-12-17,Beachcomber,5-Night Bahamas & Eastern Caribbean,03/15/27,Ocean View,DROP,499,479,-20,-4
+2026-12-17,Beachcomber,5-Night Bahamas & Eastern Caribbean,03/15/27,Balcony,DROP,649,629,-20,-3
+2026-12-17,Beachcomber,6-Night Bahamas & Western Caribbean,04/10/27,Balcony,DROP,899,879,-20,-2
+2026-12-17,Paradise,4-Night Bahamas Duo,02/01/27,Interior,DROP,209,199,-10,-5
+2026-12-17,Paradise,4-Night Bahamas Duo,02/01/27,Ocean View,DROP,209,199,-10,-5
+2026-12-17,Beachcomber,6-Night Key West & Western Caribbean,01/30/27,Interior,DROP,389,379,-10,-3
+2026-12-17,Islander,5-Night Mexico Duo,03/18/27,Balcony,DROP,549,539,-10,-2
+2026-12-17,Islander,5-Night Mexico Duo,04/10/27,Interior,DROP,349,339,-10,-3
+2026-12-17,Islander,5-Night Mexico Duo,04/10/27,Ocean View,DROP,349,339,-10,-3
+2026-12-17,Islander,5-Night Mexico Duo,04/10/27,Balcony,DROP,479,469,-10,-2
+2026-12-17,Beachcomber,7-Night Eastern Caribbean,03/20/27,Ocean View,INCREASE,829,899,70,8
+2026-12-17,Paradise,4-Night Bahamas Duo 3-Ship Meet-Up ft. Zac Brown Band,01/25/27,Interior,INCREASE,589,619,30,5
+2026-12-17,Islander,4-Night Cozumel Express,01/21/27,Interior,INCREASE,329,349,20,6
+2026-12-17,Islander,5-Night Mexico Duo,04/24/27,Interior,INCREASE,299,319,20,7
