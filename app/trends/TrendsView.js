@@ -328,7 +328,10 @@ export default function TrendsView({ data }) {
   const dealStrip = DEALS.filter((d) => d.ship && d.sail >= snap)
     .map((d) => ({ ...d, better: betterRooms(d, fares) }))
     .filter((d) => d.better.length > 0);
-  const best = last.biggestDrop;
+  // A day with no drop worth chasing used to leave this box empty. The biggest increase fills it, said plainly.
+  const bestDrop = last.biggestDrop;
+  const best = bestDrop || last.biggestIncrease;
+  const bestIsDrop = Boolean(bestDrop);
   const newN = listing.newFares.length;
   const goneN = listing.soldOut.length;
 
@@ -387,7 +390,9 @@ export default function TrendsView({ data }) {
 
             {best && (
               <div className="tr-best">
-                <p className="tr-best-label">Biggest drop on {shortDate(last.date)}</p>
+                <p className="tr-best-label">
+                  {(bestIsDrop ? "Biggest drop on " : "Biggest increase on ") + shortDate(last.date)}
+                </p>
                 <p className="tr-best-title">
                   {best.ship} {best.itin}
                 </p>
@@ -396,7 +401,7 @@ export default function TrendsView({ data }) {
                 </p>
                 <p className="tr-best-price">
                   <s>{money(best.old)}</s> <b>{money(best.new)}</b>
-                  <span className="tr-chip tr-chip--down">
+                  <span className={"tr-chip " + (bestIsDrop ? "tr-chip--down" : "tr-chip--up")}>
                     {signed(best.diff)} ({signedPct(best.pct)})
                   </span>
                 </p>
@@ -404,7 +409,7 @@ export default function TrendsView({ data }) {
                   className="btn btn-gold"
                   href={quoteHref({ ship: best.ship, cruise: best.nights + "-Night " + best.itin.replace(/^\d+-Night\s*/, "") + " (" + best.room + ")", when: longDate(best.sail) })}
                 >
-                  Ask Brent about this fare
+                  {bestIsDrop ? "Ask Brent about this fare" : "Ask Brent about this sailing"}
                 </a>
               </div>
             )}
