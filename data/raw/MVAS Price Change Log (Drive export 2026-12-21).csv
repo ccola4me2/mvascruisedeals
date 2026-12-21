@@ -2883,3 +2883,6 @@ Date Detected,Ship,Itinerary,Sailing Date,Room Type,Change Type,Old Price,New Pr
 2026-12-20,Islander,7-Night Jamaica & Western Caribbean,01/09/27,Balcony,INCREASE,779,799,20,3
 2026-12-20,Paradise,4-Night Bahamas Duo 3-Ship Meet-Up ft. Zac Brown Band,01/25/27,Interior,INCREASE,589,619,30,5
 2026-12-20,Beachcomber,"7-Night Grand Cayman, Jamaica & Bahamas 3-Ship Meet-Up ft. Zac Brown Band",01/23/27,Ocean View,INCREASE,1299,1329,30,2
+2026-12-21,Beachcomber,7-Night Eastern Caribbean,01/09/27,Ocean View,DROP,1069,999,-70,-7
+2026-12-21,Paradise,4-Night Bahamas Duo,01/04/27,Interior,INCREASE,199,219,20,10
+2026-12-21,Islander,7-Night Belize & Mexico,01/02/27,Balcony,INCREASE,429,479,50,12
