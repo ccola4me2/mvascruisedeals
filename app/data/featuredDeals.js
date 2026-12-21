@@ -130,6 +130,31 @@ export const featuredDeals = [
     },
   },
   {
+    id: "islander-4night-cozumel-tampa-apr-2027",
+    tag: "Tampa getaway",
+    title: "4-Night Cozumel Express",
+    ship: "Margaritaville at Sea Islander",
+    when: "April 29 to May 3, 2027",
+    nights: "4 nights",
+    itinerary: "Round-trip Tampa: Cozumel, plus two days at sea",
+    image: "/deals/islander.jpg",
+    cabins: [
+      { type: "Interior", name: "Cozy Interior", price: "$324.23" },
+      { type: "Oceanview", name: "Picturesque Oceanview", price: "$370.73" },
+      { type: "Balcony", name: "Breezy Balcony", price: "$445.13" },
+      { type: "Suite", name: "Grand Terrace Suite", price: "$752.03" },
+    ],
+    priceBasis: "Per guest, double occupancy. Taxes and fees included, gratuities additional.",
+    onboardCredit: "$75",
+    blurb:
+      "Four nights of tropical drinks, live music and sunshine, with a day in Cozumel and two relaxing days at sea, and a $75 onboard credit per cabin. Pick your cabin and reserve it on the group page. Nothing is paid there.",
+    cta: {
+      label: "See cabins and reserve",
+      href: "https://cruisegrouppage.com/biggs-apr27",
+      external: true,
+    },
+  },
+  {
     id: "parrot-head-day-cruise-2027",
     tag: "Group cruise",
     title: "International Parrothead Day Cruise 2027",
