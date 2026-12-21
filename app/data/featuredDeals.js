@@ -148,10 +148,46 @@ export const featuredDeals = [
     onboardCredit: "$75",
     blurb:
       "Four nights of tropical drinks, live music and sunshine, with a day in Cozumel and two relaxing days at sea, and a $75 onboard credit per cabin. Pick your cabin and reserve it on the group page. Nothing is paid there.",
-    cta: {
-      label: "See cabins and reserve",
-      href: "https://cruisegrouppage.com/biggs-apr27",
-      external: true,
+    cta: { label: "Get This Deal", href: "/contact" },
+    landing: {
+      slug: "islander-cozumel-tampa-apr-2027",
+      departs: "2027-04-29",
+      homeport: "Tampa, FL",
+      ports: ["Cozumel"],
+      from: "$324.23",
+      fromUnit: "per guest, double occupancy",
+      group: false,
+      // The deal page sends its reserve buttons to the cabin page, where the cabin is chosen.
+      reserve: { label: "See cabins and reserve", href: "https://cruisegrouppage.com/biggs-apr27" },
+      lede: "Four nights on Islander, round-trip from Tampa: a full day in Cozumel, two relaxing days at sea, and a $75 onboard credit per cabin.",
+      why: [
+        {
+          title: "Four nights, one great port",
+          text: "A day in Cozumel, Mexico, from 8:00 AM to 4:00 PM, with two days at sea on either side.",
+        },
+        {
+          title: "Sail from Tampa",
+          text: "Round-trip from Port Tampa Bay aboard Islander, leaving at 3:30 PM and back at 7:00 AM.",
+        },
+        {
+          title: "Pick your own cabin",
+          text: "Choose from Interior, Oceanview, Balcony or Suite and reserve it online. Nothing is paid on that page.",
+        },
+      ],
+      faqs: [
+        {
+          q: "Which ship is this, and where does it leave from?",
+          a: "Margaritaville at Sea Islander, sailing round-trip from Port Tampa Bay on April 29, 2027, and returning May 3.",
+        },
+        {
+          q: "Where do I reserve a cabin?",
+          a: "Use the See cabins and reserve button. It opens the cabin page, where you choose your cabin and tell us who is travelling. Nothing is paid there, and a payment link comes after your booking is confirmed.",
+        },
+        {
+          q: "Are gratuities included in this price?",
+          a: "No. Taxes and fees are included, and gratuities are additional. I confirm the current rate in your quote.",
+        },
+      ],
     },
   },
   {

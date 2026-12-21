@@ -246,8 +246,8 @@ export default function DealLandingPage({ params }) {
           </p>
           <p className="dl-hero-lede">{L.lede}</p>
           <div className="dl-hero-actions">
-            <a href="#quote" className="btn btn-primary btn-lg">
-              {L.group ? "Reserve your cabin" : "Get this fare"}
+            <a href={L.reserve ? L.reserve.href : "#quote"} {...(L.reserve ? { target: "_blank", rel: "noopener" } : {})} className="btn btn-primary btn-lg">
+              {L.reserve ? L.reserve.label : L.group ? "Reserve your cabin" : "Get this fare"}
             </a>
             <a href="tel:+15617779911" className="btn btn-glass btn-lg">
               Call or text (561) 777-9911
@@ -576,8 +576,8 @@ export default function DealLandingPage({ params }) {
               {deal.includes && <li>{sentence(deal.includes)} included</li>}
             </ul>
             {deal.limited && <p className="dl-reserve-limited">{deal.limited}</p>}
-            <a href="#quote" className="btn btn-primary btn-lg">
-              {L.group ? "Reserve your cabin" : "Get this fare"}
+            <a href={L.reserve ? L.reserve.href : "#quote"} {...(L.reserve ? { target: "_blank", rel: "noopener" } : {})} className="btn btn-primary btn-lg">
+              {L.reserve ? L.reserve.label : L.group ? "Reserve your cabin" : "Get this fare"}
             </a>
             <a href="tel:+15617779911" className="dl-reserve-call">
               Or call or text (561) 777-9911
