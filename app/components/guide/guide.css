@@ -407,6 +407,37 @@
   font-size: 12.5px;
   color: #3c4c58;
 }
+/* Page 1, only for guests who said they have already booked. */
+.gd-booked {
+  flex: none;
+  margin: 10px 56px 0;
+  padding: 8px 16px;
+  background: #fff;
+  border-left: 5px solid var(--g-gold);
+  box-shadow: inset 0 0 0 1px rgba(14, 59, 83, 0.12);
+  font-size: 12px;
+  line-height: 1.4;
+}
+.gd-page .gd-booked h2 {
+  margin: 0 0 2px;
+  font-size: 18px;
+  line-height: 1.2;
+}
+.gd-page .gd-booked p {
+  margin-top: 2px;
+}
+.gd-booked i {
+  font-family: var(--font-display-stack), Georgia, serif;
+  color: var(--g-navy);
+}
+.gd-page .gd-booked .gd-booked-fine {
+  font-size: 10px;
+  color: #51606e;
+}
+.gd-page .gd-booked ~ .gd-body {
+  padding-top: 10px;
+}
+
 .gd-photo {
   position: relative;
   flex: 1 1 0;
@@ -423,6 +454,23 @@
   height: 100%;
   object-fit: cover;
   object-position: center 40%;
+}
+/* With the booked note the photo takes only the space left over, and hides when that is too small. */
+.gd-booked ~ .gd-photo {
+  margin-top: 0;
+  margin-bottom: 0;
+  background: transparent;
+  container-type: size;
+}
+.gd-booked ~ .gd-photo img {
+  top: 10px;
+  height: calc(100% - 20px);
+  border-radius: 12px;
+}
+@container (max-height: 100px) {
+  .gd-booked ~ .gd-photo img {
+    display: none;
+  }
 }
 
 /* ---------- page 2: ports ---------- */
@@ -1156,6 +1204,10 @@
     display: none;
   }
 
+  .gd-read .gd-page .gd-booked {
+    margin: 14px 18px 0;
+  }
+
   /* headings and bands */
   .gd-read .gd-page .gd-hero {
     padding: 22px 18px 18px;
@@ -1217,6 +1269,22 @@
     flex: none;
     aspect-ratio: 16 / 9;
     margin: 14px 18px 4px;
+  }
+  /* The reading view has no page height to fit, so the photo always shows. */
+  .gd-read .gd-page .gd-booked ~ .gd-photo {
+    container-type: normal;
+    margin: 14px 18px 4px;
+  }
+  .gd-read .gd-page .gd-booked ~ .gd-photo img {
+    display: block;
+    top: 0;
+    height: 100%;
+  }
+  .gd-read .gd-page .gd-booked {
+    font-size: 14px;
+  }
+  .gd-read .gd-page .gd-booked .gd-booked-fine {
+    font-size: 12px;
   }
 
   /* ports */

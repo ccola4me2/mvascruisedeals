@@ -42,7 +42,7 @@ export default function GuideViewer() {
   // Read ?s= (itinerary) and ?d= (sailing date) once, in the browser.
   useEffect(() => {
     const q = new URLSearchParams(window.location.search);
-    setQuery({ s: q.get("s"), d: q.get("d"), debug: q.get("debug"), pick: q.get("pick"), today: q.get("today") });
+    setQuery({ s: q.get("s"), d: q.get("d"), debug: q.get("debug"), pick: q.get("pick"), today: q.get("today"), booked: q.get("booked") === "1" });
   }, []);
 
   useEffect(() => {
@@ -356,7 +356,7 @@ export default function GuideViewer() {
             style={reading ? undefined : { width: PAGE_W * scale, height: stackHeight(g.pages) * scale }}
           >
             <div className="gd-sheet" style={reading ? undefined : { transform: "scale(" + scale + ")" }}>
-              <GuidePages g={g} />
+              <GuidePages g={query.booked ? { ...g, booked: true } : g} />
             </div>
           </div>
         </div>

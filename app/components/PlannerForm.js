@@ -116,7 +116,10 @@ export default function PlannerForm() {
   }, [q, matches.length, records]);
 
   const rec = records && sel ? records.find((r) => r.id === sel) : null;
-  const guideHref = rec ? "/guide/?s=" + encodeURIComponent(rec.id) + (date ? "&d=" + date : "") : "#";
+  // booked=1 shows the "Already booked?" note on page 1 of the guide.
+  const guideHref = rec
+    ? "/guide/?s=" + encodeURIComponent(rec.id) + (date ? "&d=" + date : "") + (stage === "booked" ? "&booked=1" : "")
+    : "#";
 
   function pick(r) {
     track("planner_pick", { sailing: r.id });

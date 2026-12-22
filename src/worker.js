@@ -375,7 +375,8 @@ async function handlePlan(request, env) {
   const dupe = await throttled("plan-email-" + (await shortHash(email)), 600);
 
   const g = buildGuide(it, date, today);
-  const url = SITE + "/guide/?s=" + encodeURIComponent(it.id) + "&d=" + date;
+  // booked=1 shows the "Already booked?" note on page 1 of the guide.
+  const url = SITE + "/guide/?s=" + encodeURIComponent(it.id) + "&d=" + date + (stage === "booked" ? "&booked=1" : "");
 
   // 1. File the lead in CTT (needs PLAN_FORM_SLUG).
   let filed = false;

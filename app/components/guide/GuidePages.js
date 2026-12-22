@@ -58,6 +58,19 @@ export function Page1({ g }) {
           </div>
         ))}
       </div>
+      {g.booked && (
+        <aside className="gd-booked">
+          <h2>Already Booked? You&apos;re Not Too Late.</h2>
+          <p>
+            Booked directly with Margaritaville at Sea? Move your reservation to me and get{" "}
+            <b>up to $100 in onboard credit</b> (varies by cabin and sailing), at no extra cost.
+          </p>
+          <p>Send me your name and sail date, and I&apos;ll check yours. No pressure. Fins up! <i>Brent</i></p>
+          <p className="gd-booked-fine">
+            Transfers usually need to happen at least 30 days before you sail. GovX and casino rates do not apply.
+          </p>
+        </aside>
+      )}
       <div className="gd-body gd-cols">
         <div>
           <h2>Your route</h2>
