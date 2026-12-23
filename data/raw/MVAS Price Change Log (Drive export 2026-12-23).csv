@@ -2950,3 +2950,55 @@ Date Detected,Ship,Itinerary,Sailing Date,Room Type,Change Type,Old Price,New Pr
 2026-12-22,Beachcomber,7-Night Eastern Caribbean,01/09/27,Ocean View,INCREASE,999,1069,70,7
 2026-12-22,Paradise,3-Night Grand Bahama Escape,03/12/27,Suite,INCREASE,999,1099,100,10
 2026-12-22,Paradise,3-Night Grand Bahama Escape,01/29/27,Suite,INCREASE,699,899,200,29
+2026-12-23,Islander,5-Night Mexico Duo,01/16/27,Ocean View,DROP,299,279,-20,-7
+2026-12-23,Islander,5-Night Mexico Duo,01/16/27,Suite,DROP,1099,999,-100,-9
+2026-12-23,Paradise,3-Night Grand Bahama Escape,01/29/27,Suite,DROP,899,699,-200,-22
+2026-12-23,Islander,7-Night Belize & Mexico,01/02/27,Ocean View,DROP,379,349,-30,-8
+2026-12-23,Islander,7-Night Belize & Mexico,01/02/27,Balcony,DROP,479,429,-50,-10
+2026-12-23,Islander,7-Night Belize & Mexico,01/02/27,Suite,DROP,1499,1399,-100,-7
+2026-12-23,Islander,7-Night Jamaica & Western Caribbean,01/09/27,Interior,DROP,479,449,-30,-6
+2026-12-23,Islander,7-Night Jamaica & Western Caribbean,01/09/27,Ocean View,DROP,549,529,-20,-4
+2026-12-23,Islander,7-Night Jamaica & Western Caribbean,01/09/27,Balcony,DROP,779,729,-50,-6
+2026-12-23,Paradise,3-Night Nassau Escape,04/23/27,Interior,DROP,219,209,-10,-5
+2026-12-23,Paradise,3-Night Nassau Escape,04/23/27,Ocean View,DROP,239,229,-10,-4
+2026-12-23,Paradise,3-Night Grand Bahama Escape,04/16/27,Interior,DROP,219,209,-10,-5
+2026-12-23,Paradise,3-Night Grand Bahama Escape,04/16/27,Ocean View,DROP,229,219,-10,-4
+2026-12-23,Islander,4-Night Cozumel Express,04/01/27,Suite,DROP,849,799,-50,-6
+2026-12-23,Beachcomber,5-Night Bahamas & Eastern Caribbean,03/06/27,Balcony,DROP,599,579,-20,-3
+2026-12-23,Islander,5-Night Bahamas Duo,04/19/27,Interior,DROP,439,349,-90,-21
+2026-12-23,Islander,5-Night Bahamas Duo,04/19/27,Ocean View,DROP,499,399,-100,-20
+2026-12-23,Islander,5-Night Bahamas Duo,04/19/27,Balcony,DROP,599,499,-100,-17
+2026-12-23,Islander,5-Night Bahamas Duo,04/19/27,Suite,DROP,1279,1099,-180,-14
+2026-12-23,Beachcomber,7-Night Eastern Caribbean,04/03/27,Balcony,DROP,1149,1099,-50,-4
+2026-12-23,Islander,5-Night Key West & Grand Bahama,04/05/27,Interior,DROP,429,399,-30,-7
+2026-12-23,Islander,5-Night Key West & Grand Bahama,04/05/27,Ocean View,DROP,549,499,-50,-9
+2026-12-23,Islander,5-Night Key West & Grand Bahama,04/05/27,Balcony,DROP,729,649,-80,-11
+2026-12-23,Beachcomber,"7-Night Key West, Bahamas & Western Caribbean",03/27/27,Balcony,DROP,1159,1099,-60,-5
+2026-12-23,Paradise,4-Night Bahamas Duo,02/01/27,Ocean View,INCREASE,199,209,10,5
+2026-12-23,Paradise,4-Night Bahamas Duo,01/04/27,Ocean View,INCREASE,189,219,30,16
+2026-12-23,Paradise,4-Night Bahamas Duo,01/04/27,Suite,INCREASE,1089,1399,310,28
+2026-12-23,Beachcomber,7-Night Eastern Caribbean,01/09/27,Interior,INCREASE,589,599,10,2
+2026-12-23,Paradise,4-Night Key West & Grand Bahama,01/11/27,Interior,INCREASE,169,179,10,6
+2026-12-23,Paradise,3-Night Grand Bahama Escape,02/26/27,Interior,INCREASE,199,209,10,5
+2026-12-23,Beachcomber,4-Night Key West & Bahamas,02/09/27,Interior,INCREASE,299,319,20,7
+2026-12-23,Beachcomber,4-Night Key West & Bahamas,02/09/27,Ocean View,INCREASE,349,369,20,6
+2026-12-23,Beachcomber,4-Night Key West & Bahamas,02/09/27,Balcony,INCREASE,779,799,20,3
+2026-12-23,Beachcomber,6-Night Key West & Western Caribbean,01/30/27,Interior,INCREASE,379,389,10,3
+2026-12-23,Beachcomber,6-Night Key West & Western Caribbean,01/30/27,Ocean View,INCREASE,569,589,20,4
+2026-12-23,Beachcomber,7-Night Eastern Caribbean,01/16/27,Ocean View,INCREASE,529,599,70,13
+2026-12-23,Beachcomber,7-Night Eastern Caribbean,01/16/27,Suite,INCREASE,2829,3999,1170,41
+2026-12-23,Beachcomber,7-Night Eastern Caribbean,02/27/27,Interior,INCREASE,499,549,50,10
+2026-12-23,Islander,5-Night Key West & Grand Bahama,02/15/27,Ocean View,INCREASE,549,569,20,4
+2026-12-23,Islander,5-Night Key West & Grand Bahama,02/15/27,Suite,INCREASE,1529,1549,20,1
+2026-12-23,Islander,7-Night Key West & Mexico,02/20/27,Suite,INCREASE,1949,2049,100,5
+2026-12-23,Paradise,4-Night Bahamas Duo,04/05/27,Suite,INCREASE,1199,1399,200,17
+2026-12-23,Paradise,3-Night Grand Bahama Escape,03/12/27,Ocean View,INCREASE,229,239,10,4
+2026-12-23,Paradise,3-Night Grand Bahama Escape,03/19/27,Ocean View,INCREASE,219,229,10,5
+2026-12-23,Paradise,2-Night Grand Bahama Getaway,03/05/27,Ocean View,INCREASE,199,219,20,10
+2026-12-23,Islander,4-Night Cozumel Express,04/01/27,Interior,INCREASE,339,349,10,3
+2026-12-23,Beachcomber,5-Night Bahamas & Eastern Caribbean,03/06/27,Interior,INCREASE,299,319,20,7
+2026-12-23,Beachcomber,5-Night Bahamas & Eastern Caribbean,03/06/27,Ocean View,INCREASE,369,379,10,3
+2026-12-23,Beachcomber,5-Night Bahamas & Eastern Caribbean,03/06/27,Suite,INCREASE,1599,2099,500,31
+2026-12-23,Beachcomber,7-Night Eastern Caribbean,03/20/27,Suite,INCREASE,2799,2999,200,7
+2026-12-23,Beachcomber,5-Night Bahamas & Eastern Caribbean,03/15/27,Ocean View,INCREASE,479,499,20,4
+2026-12-23,Beachcomber,6-Night Bahamas & Western Caribbean,04/10/27,Interior,INCREASE,389,399,10,3
