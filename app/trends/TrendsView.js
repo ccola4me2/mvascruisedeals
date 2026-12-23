@@ -218,6 +218,71 @@ function MoveRow({ m, fares, guides, since }) {
   );
 }
 
+// The fares behind the "Newly listed" and "Sold out" tiles.
+function ListingList({ tab, rows, guides, since, onClose }) {
+  const [all, setAll] = useState(false);
+  const PAGE = 8;
+  const sorted = [...rows].sort((a, b) => a.sail.localeCompare(b.sail) || a.ship.localeCompare(b.ship) || a.price - b.price);
+  const shown = all ? sorted : sorted.slice(0, PAGE);
+  const isNew = tab === "new";
+  return (
+    <section className="section" id="listing">
+      <div className="container">
+        <div className="section-head">
+          <div>
+            <p className="eyebrow">Since the {shortDate(since)} check</p>
+            <h2>{isNew ? "Newly listed fares" : "Sold out fares"}</h2>
+          </div>
+          <button type="button" className="btn btn-outline" onClick={onClose}>Close</button>
+        </div>
+        <p className="tr-count">{plural(rows.length, "fare")}</p>
+        <ul className="tr-list">
+          {shown.map((f) => {
+            const cruise = f.nights + "-Night " + f.itin.replace(/^\d+-Night\s*/, "");
+            const ask = quoteHref({ ship: f.ship, cruise: cruise + " (" + f.room + ")", when: longDate(f.sail) });
+            return (
+              <li className="tr-row" key={f.ship + f.itin + f.sail + f.room}>
+                <div className="tr-row-main">
+                  <p className="tr-row-top">
+                    <span className={"tr-ship tr-ship--" + f.ship.toLowerCase()}>{f.ship}</span>
+                    <span className="tr-row-room">{f.room}</span>
+                  </p>
+                  <h3>{f.itin}</h3>
+                  <p className="tr-row-meta">
+                    Sails {longDate(f.sail)} &middot; {plural(f.nights, "night")}
+                  </p>
+                </div>
+                <div className="tr-row-price">
+                  <p className="tr-was-now">
+                    <b>{money(f.price)}</b>
+                  </p>
+                  <p className="tr-row-meta">{isNew ? "per person" : "last price seen"}</p>
+                </div>
+                <div className="tr-row-side">
+                  {isNew ? (
+                    <RowLinks ask={ask} guide={guideLink(guides, f.ship, f.itin, f.sail)} watch={watchLink(guides, f.ship, f.itin, f.sail)} />
+                  ) : (
+                    <span className="tr-links tr-rl">
+                      <a className="tr-watchbtn" href={ask}>Ask Brent</a>
+                    </span>
+                  )}
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+        {rows.length > PAGE && (
+          <p className="tr-more">
+            <button type="button" className="btn btn-outline" onClick={() => setAll(!all)}>
+              {all ? "Show fewer" : "Show all " + rows.length}
+            </button>
+          </p>
+        )}
+      </div>
+    </section>
+  );
+}
+
 function ActivityChart({ timeline }) {
   const rows = timeline.slice(-30);
   const max = Math.max(1, ...rows.map((r) => r.drops + r.increases));
@@ -273,6 +338,26 @@ export default function TrendsView({ data }) {
   const [room, setRoom] = useState("All");
   const [sort, setSort] = useState("dollars");
   const [all, setAll] = useState(false);
+  const [listTab, setListTab] = useState(null);
+
+  const scrollTo = (id) =>
+    setTimeout(() => {
+      const el = document.getElementById(id);
+      if (el) el.scrollIntoView({ block: "start", behavior: "smooth" });
+    }, 80);
+  // The drops and increases tiles open the latest day's list, unfiltered, so it matches the number.
+  const showMoves = (direction) => {
+    setWin("latest");
+    setDir(direction);
+    setShip("All");
+    setRoom("All");
+    setAll(false);
+    scrollTo("moves");
+  };
+  const showListing = (tab) => {
+    setListTab(tab);
+    scrollTo("listing");
+  };
 
   // Menu links like /trends/#week and /trends/#price-watch: switch the list to
   // the 7 day view when asked, then scroll to the section.
@@ -365,28 +450,32 @@ export default function TrendsView({ data }) {
               </p>
             </div>
 
-            <dl className="tr-tiles">
-              <div className="tr-tile tr-tile--down">
-                <dt>Price drops</dt>
-                <dd>{last.drops}</dd>
-                <p>{shortDate(last.date)}</p>
-              </div>
-              <div className="tr-tile tr-tile--up">
-                <dt>Price increases</dt>
-                <dd>{last.increases}</dd>
-                <p>{shortDate(last.date)}</p>
-              </div>
-              <div className="tr-tile">
-                <dt>Newly listed</dt>
-                <dd>{newN}</dd>
-                <p>vs {shortDate(listing.comparedWith)}</p>
-              </div>
-              <div className="tr-tile">
-                <dt>Sold out</dt>
-                <dd>{goneN}</dd>
-                <p>vs {shortDate(listing.comparedWith)}</p>
-              </div>
-            </dl>
+            <div className="tr-tiles">
+              <button type="button" className="tr-tile tr-tile--down" disabled={!last.drops} onClick={() => showMoves("drops")}>
+                <span className="tr-tile-label">Price drops</span>
+                <span className="tr-tile-n">{last.drops}</span>
+                <span className="tr-tile-when">{shortDate(last.date)}</span>
+                {last.drops > 0 && <span className="tr-tile-go">See list</span>}
+              </button>
+              <button type="button" className="tr-tile tr-tile--up" disabled={!last.increases} onClick={() => showMoves("increases")}>
+                <span className="tr-tile-label">Price increases</span>
+                <span className="tr-tile-n">{last.increases}</span>
+                <span className="tr-tile-when">{shortDate(last.date)}</span>
+                {last.increases > 0 && <span className="tr-tile-go">See list</span>}
+              </button>
+              <button type="button" className="tr-tile" disabled={!newN} onClick={() => showListing("new")}>
+                <span className="tr-tile-label">Newly listed</span>
+                <span className="tr-tile-n">{newN}</span>
+                <span className="tr-tile-when">vs {shortDate(listing.comparedWith)}</span>
+                {newN > 0 && <span className="tr-tile-go">See list</span>}
+              </button>
+              <button type="button" className="tr-tile" disabled={!goneN} onClick={() => showListing("gone")}>
+                <span className="tr-tile-label">Sold out</span>
+                <span className="tr-tile-n">{goneN}</span>
+                <span className="tr-tile-when">vs {shortDate(listing.comparedWith)}</span>
+                {goneN > 0 && <span className="tr-tile-go">See list</span>}
+              </button>
+            </div>
 
             {best && (
               <div className="tr-best">
@@ -460,6 +549,17 @@ export default function TrendsView({ data }) {
             </p>
           </div>
         </section>
+      )}
+
+      {listTab && (
+        <ListingList
+          key={listTab}
+          tab={listTab}
+          rows={listTab === "new" ? listing.newFares : listing.soldOut}
+          guides={guides}
+          since={listing.comparedWith}
+          onClose={() => setListTab(null)}
+        />
       )}
 
       {/* What moved: the net drops for the week, or the full list by window */}

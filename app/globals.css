@@ -5537,16 +5537,28 @@ img {
   gap: 10px;
 }
 .tr-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
   padding: 14px 14px 12px;
+  font: inherit;
+  text-align: left;
   background: var(--sand);
+  border: 0;
   border-radius: 14px;
   border-top: 4px solid var(--line);
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
+.tr-tile:hover:not(:disabled) { transform: translateY(-2px); box-shadow: var(--shadow-sm); }
+.tr-tile:focus-visible { outline: 3px solid var(--ocean); outline-offset: 2px; }
+.tr-tile:disabled { cursor: default; }
 .tr-tile--down { border-top-color: var(--teal); }
 .tr-tile--up { border-top-color: var(--coral); }
-.tr-tile dt { font-size: 0.78rem; font-weight: 700; color: var(--slate); }
-.tr-tile dd { margin: 2px 0 0; font-family: var(--font-display-stack); font-size: 2.3rem; line-height: 1; font-weight: 700; color: var(--navy); }
-.tr-tile p { margin: 4px 0 0; font-size: 0.74rem; color: var(--slate); }
+.tr-tile-label { font-size: 0.78rem; font-weight: 700; color: var(--slate); }
+.tr-tile-n { margin-top: 2px; font-family: var(--font-display-stack); font-size: 2.3rem; line-height: 1; font-weight: 700; color: var(--navy); }
+.tr-tile-when { margin-top: 4px; font-size: 0.74rem; color: var(--slate); }
+.tr-tile-go { margin-top: 6px; font-size: 0.74rem; font-weight: 800; color: var(--ocean); text-decoration: underline; }
 .tr-best {
   grid-column: 2;
   grid-row: 1 / span 2;
@@ -5759,7 +5771,7 @@ img {
 }
 
 /* Menu links jump to these sections: leave room for the sticky header. */
-#moves, #sailing-soon, #price-watch, #lowest-per-night { scroll-margin-top: 90px; }
+#listing, #moves, #sailing-soon, #price-watch, #lowest-per-night { scroll-margin-top: 90px; }
 
 /* The open mobile menu lives inside the fixed header. Taller than the screen, its
    lower half (the quote button and phone number) could not be reached, so it is
