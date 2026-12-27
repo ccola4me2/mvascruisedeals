@@ -3026,3 +3026,6 @@ Date Detected,Ship,Itinerary,Sailing Date,Room Type,Change Type,Old Price,New Pr
 2026-12-26,Beachcomber,7-Night Dominican Republic & Western Caribbean,05/01/27,Suite,DROP,1599,1579,-20,-1
 2026-12-26,Beachcomber,8-Night ABC Islands Southern Caribbean,04/16/27,Ocean View,INCREASE,1219,1229,10,1
 2026-12-26,Islander,4-Night Cozumel Express,03/09/27,Suite,DROP,849,799,-50,-6
+2026-12-27,Beachcomber,8-Night ABC Islands Southern Caribbean,04/16/27,Ocean View,DROP,1229,1219,-10,-1
+2026-12-27,Paradise,4-Night Key West & Grand Bahama,01/11/27,Interior,INCREASE,169,179,10,6
+2026-12-27,Beachcomber,"7-Night Grand Cayman, Jamaica & Bahamas 3-Ship Meet-Up ft. Zac Brown Band",01/23/27,Balcony,INCREASE,2299,2999,700,30
